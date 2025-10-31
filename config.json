@@ -1,0 +1,33 @@
+{
+  "cache": {
+    "ttl": {
+      "entities": {
+        "competitions": 86400000,
+        "conferences": 86400000,
+        "tournaments": 86400000,
+        "teams": 86400000,
+        "competition-teams": 86400000,
+        "players": 86400000,
+        "competition-team-players": 86400000,
+        "games": 3600000
+      },
+      "stats": {
+        "period-box": 3600000,
+        "game-box": 3600000,
+        "game-pbp": 3600000,
+        "agg-box": 3600000,
+        "agg-pbp": 3600000,
+        "agg-by-qualifier": 3600000
+      },
+      "lineup": {
+        "lineups-agg": 3600000,
+        "on-off-agg": 3600000
+      },
+      "possessions": {
+        "possessions": 300000,
+        "chances": 300000
+      }
+    },
+    "maxPageFetchLimit": 10000
+  }
+}

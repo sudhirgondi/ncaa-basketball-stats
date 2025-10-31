@@ -1,0 +1,900 @@
+key,label1,label2,label3,label4,sign,unit,description
+and1,And1s,And 1s,And 1s,And 1s,pos,int,The total number of times a shot was made while being fouled by a defender from the opposing team (total number of And 1s).
+and1P100,And1/100,And1/100,And 1s / 100 Poss,And 1s / 100 Poss,pos,num,The number of and 1s (made shot + foul drawn) per 100 possessions.
+and1P40,And1/40,And1/40,And 1s / 40 Mins,And 1s / 40 Mins,pos,num,The number of and 1s (made shot + foul drawn) per 40 minutes.
+and1Pct,And1%,And1%,And 1 Pct,And 1 Percentage,pos,pct,The percentage of shooting fouls drawn where the shot was made.
+and1Pct3P,3A1%,3And1%,And 1 Pct on SFL3,And 1 Percentage on 3P SFLs,pos,pct,The percentage of 3-point shooting fouls drawn where the shot was made.
+and1Pg,And1/G,And1/G,And 1s / Game,And 1s / Game,pos,num,The number of and 1s (made shot + foul drawn) per game.
+and1on2s,2A1s,2P And 1s,And 1s on SFL2,And 1s on 2P SFLs,pos,int,The total number of times a 2-point shot was made while being fouled by a defender from the opposing team (total number of And 1s made on 2-point shooting fouls).
+and1on3s,3A1s,3P And 1s,And 1s on SFL3,And 1s on 3P SFLs,pos,int,The total number of times a 3-point shot was made while being fouled by a defender from the opposing team (total number of And 1s made on 3-point shooting fouls).
+ast,AST,AST,Assists,Assists,pos,int,The total number of assists.
+ast2,AST,AST2,2P Assists,2P Assists,pos,int,The total number of assists where the shooter scored on a 2-point shot.
+ast2P100,AST/100,AST2/100,2P Assists / 100 Poss,2P Assists / 100 Poss,pos,num,The total number of assists per 100 possessions where the shooter scored on a 2-point shot.
+ast2P40,AST/40,AST2/40,2P Assists / 40 Mins,2P Assists / 40 Mins,pos,num,The total number of assists per 40 minutes where the shooter scored on a 2-point shot.
+ast2Pg,AST/G,AST2/G,2P Assists / Game,2P Assists / Game,pos,num,The total number of assists per game where the shooter scored on a 2-point shot.
+ast3,AST,AST3,3P Assists,3P Assists,pos,int,The total number of assists where the shooter scored on a 3-point shot.
+ast3P100,AST/100,AST3/100,3P Assists / 100 Poss,3P Assists / 100 Poss,pos,num,The total number of assists per 100 possessions where the shooter scored on a 3-point shot.
+ast3P40,AST/40,AST3/40,3P Assists / 40 Mins,3P Assists / 40 Mins,pos,num,The total number of assists per 40 minutes where the shooter scored on a 3-point shot.
+ast3Pg,AST/G,AST3/G,3P Assists / Game,3P Assists / Game,pos,num,The total number of assists per game where the shooter scored on a 3-point shot.
+astAgst,AST,AST AGST,Opponent Assists,Opponent Assists,neg,int,The total number of assists by the opponent.
+astP100,AST/100,AST/100,Assists / 100 Poss,Assists / 100 Poss,pos,num,An estimate of the number of assists per 100 possessions played.
+astP40,AST/40,AST/40,Assists / 40 Mins,Assists / 40 Mins,pos,num,The number of assists per 40 minutes played.
+astPct,AST%,AST%,Assist Pct,Assist Percentage,pos,pct,"Team: Percentage of the team's made shots that were assisted.,  Player: An estimate of the percentage of teammate field goals a player assisted while he was on the floor."
+astPg,AST/G,AST/G,Assists / Game,Assists / Game,pos,num,The number of assists per game.
+astRatio,AST Ratio,AST Ratio,Assist Ratio,Assist Ratio,pos,pct,"Team: Percentage of the team's possessions that ends in an assist.,  Player: The percentage of possessions used by the player that ends in an assist."
+astTm,,,,,,,
+astTov,AST/TOV,AST/TOV,Ast/Tov Ratio,Assist-To-Turnover Ratio,pos,ratio,The ratio of total assists to total turnovers committed by the player or team.
+astUsage,AST/USG,AST/USG,Assist-Usage Ratio,Assist-To-Usage Ratio,pos,ratio,
+astdPts,ASTDPTS,ASTDPTS,Assisted PTS,Points Assisted On,pos,int,
+atb3Ast,AST,ATB3 AST,Above Break 3s Assists,Above Break 3s Assists,pos,int,The total number of assists where the shooter scored an above the break 3.
+atb3AstP100,AST/100,ATB3 AST/100,Above Break 3s Assists / 100 Poss,Above Break 3s Assists / 100 Poss,pos,num,The total number of assists per 100 possessions where the shooter scored an above the break 3.
+atb3AstP40,AST/40,ATB3 AST/40,Above Break 3s Assists / 40 Mins,Above Break 3s Assists / 40 Mins,pos,num,The total number of assists per 40 minutes where the shooter scored an above the break 3.
+atb3AstPg,AST/G,ATB3 AST/G,Above Break 3s Assists / Game,Above Break 3s Assists / Game,pos,num,The total number of assists per game where the shooter scored an above the break 3.
+atb3AstdPct,ASTD%,ATB3 ASTD%,Above Break 3s Assisted Pct,Above Break 3s Assisted Pct,pos,pct,The percentage of shots made on above the break 3s that were assisted.
+atb3Drb,DRB,ATB3 DRB,Above Break 3s Def Rebounds,Above Break 3s Defensive Rebounds,pos,int,The total number of defensive rebounds grabbed on opponent's missed above the break 3s.
+atb3DrbChnc,CHNC,ATB3 DRB CHNC,Above Break 3s Def Rebound Chances,Above Break 3s Defensive Rebound Chances,pos,int,The total number of defensive rebounds chances (defensive rebounds grabbed plus opponent offensive rebounds) on opponent's missed above the break 3s.
+atb3DrbPct,DRB%,ATB3 DRB%,Above Break 3s Def Rebound Pct,Above Break 3s Defensive Rebounding Percentage,pos,pct,Percentage of the opponent's missed above the break 3s that were defensive rebounded by the team.
+atb3FgPct,FG%,ATB3 FG%,ATB 3s FG%,Above Break 3s FG%,pos,pct,Field goal percentage on above the break 3s.
+atb3FgPctS01,FG%,ATB3 FG% (0-10s),ATB3 FG% (0-10s on Shot Clock),Above Break 3s FG% with 0-10 Secs on Shot Clock,pos,pct,Field goal percentage on above the break 3s taken with 0 - 10 seconds remaining on the shot clock.
+atb3FgPctS12,FG%,ATB3 FG% (10-20s),ATB3 FG% (10-20s on Shot Clock),Above Break 3s FG% with 10-20 Secs on Shot Clock,pos,pct,Field goal percentage on above the break 3s taken with 10 - 20 seconds remaining on the shot clock.
+atb3FgPctS23,FG%,ATB3 FG% (20-30s),ATB3 FG% (20-30s on Shot Clock),Above Break 3s FG% with 20-30 Secs on Shot Clock,pos,pct,Field goal percentage on above the break 3s taken with 20 - 30 seconds remaining on the shot clock.
+atb3Fga,FGA,ATB3 FGA,ATB 3s FGA,Above Break 3s FGA,pos,int,The total number of field goal attempts on above the break 3s.
+atb3FgaFreq,FGA%,ATB3 FGA%,ATB 3s FGA%,Above Break 3s FGA%,pos,pct,Percentage of shots taken as above the break 3s.
+atb3FgaFreqAllS01,FGA%,ATB3 FGA% (0-10s) A,ATB3 FGA% (0-10s) % All,Above Break 3s FGA% (0-10s) % of all shots,pos,pct,Percentage of all shots taken that were above the break 3s with 0 - 10 seconds remaining on the shot clock.
+atb3FgaFreqAllS12,FGA%,ATB3 FGA% (10-20s) A,ATB3 FGA% (10-20s) % All,Above Break 3s FGA% (10-20s) % of all shots,pos,pct,Percentage of all shots taken that were above the break 3s with 10 - 20 seconds remaining on the shot clock.
+atb3FgaFreqAllS23,FGA%,ATB3 FGA% (20-30s) A,ATB3 FGA% (20-30s) % All,Above Break 3s FGA% (20-30s) % of all shots,pos,pct,Percentage of all shots taken that were above the break 3s with 20 - 30 seconds remaining on the shot clock.
+atb3FgaFreqClockS01,FGA%,ATB3 FGA% (0-10s) C,ATB3 FGA% (0-10s) % Clock,Above Break 3s FGA% (0-10s) % of 0-10s shots,pos,pct,Percentage of all shots taken with 0 - 10 seconds remaining on the shot clock that were above the break 3s.
+atb3FgaFreqClockS12,FGA%,ATB3 FGA% (10-20s) C,ATB3 FGA% (10-20s) % Clock,Above Break 3s FGA% (10-20s) % of 10-20s shots,pos,pct,Percentage of all shots taken with 10 - 20 seconds remaining on the shot clock that were above the break 3s.
+atb3FgaFreqClockS23,FGA%,ATB3 FGA% (20-30s) C,ATB3 FGA% (20-30s) % Clock,Above Break 3s FGA% (20-30s) % of 20-30s shots,pos,pct,Percentage of all shots taken with 20 - 30 seconds remaining on the shot clock that were above the break 3s.
+atb3FgaFreqZoneS01,FGA%,ATB3 FGA% (0-10s) Z,ATB3 FGA% (0-10s) % ATB 3s,Above Break 3s FGA% (0-10s) % of ATB 3s,pos,pct,Percentage of all above the break 3s that were taken with 0 - 10 seconds remaining on the shot clock.
+atb3FgaFreqZoneS12,FGA%,ATB3 FGA% (10-20s) Z,ATB3 FGA% (10-20s) % ATB 3s,Above Break 3s FGA% (10-20s) % of ATB 3s,pos,pct,Percentage of all above the break 3s that were taken with 10 - 20 seconds remaining on the shot clock.
+atb3FgaFreqZoneS23,FGA%,ATB3 FGA% (20-30s) Z,ATB3 FGA% (20-30s) % ATB 3s,Above Break 3s FGA% (20-30s) % of ATB 3s,pos,pct,Percentage of all above the break 3s that were taken with 20 - 30 seconds remaining on the shot clock.
+atb3FgaP100,FGA/100,ATB3 FGA/100,ATB 3s FGA / 100,Above Break 3s FGA / 100 Poss,pos,num,Field goal attempts on above the break 3s per 100 possessions played.
+atb3FgaP40,FGA/40,ATB3 FGA/40,ATB 3s FGA / 40,Above Break 3s FGA / 40 Mins,pos,num,Field goal attempts on above the break 3s per 40 minutes played.
+atb3FgaPg,FGA/G,ATB3 FGA/G,ATB 3s FGA / Game,Above Break 3s FGA / Game,pos,num,Field goal attempts on above the break 3s per game.
+atb3FgaS01,FGA,ATB3 FGA (0-10s),ATB 3s FGA (0-10s),Above Break 3s FGAs with 0-10 Secs on Shot Clock,pos,int,The total number of field goal attempts on above the break 3s taken with 0 - 10 seconds remaining on the shot clock.
+atb3FgaS12,FGA,ATB3 FGA (10-20s),ATB 3s FGA (10-20s),Above Break 3s FGAs with 10-20 Secs on Shot Clock,pos,int,The total number of field goal attempts on above the break 3s taken with 10 - 20 seconds remaining on the shot clock.
+atb3FgaS23,FGA,ATB3 FGA (20-30s),ATB 3s FGA (20-30s),Above Break 3s FGAs with 20-30 Secs on Shot Clock,pos,int,The total number of field goal attempts on above the break 3s taken with 20 - 30 seconds remaining on the shot clock.
+atb3Fgm,FGM,ATB3 FGM,ATB 3s FGM,Above Break 3s FGM,pos,int,The total number of field goals made on above the break 3s.
+atb3FgmA,aFGM,ATB3 aFGM,Assisted Above Break 3s,Assisted Above Break 3s,pos,int,The total number of assisted above the break 3s made by the player or team.
+atb3FgmAP100,aFGM/100,ATB3 aFGM/100,Assisted Above Break 3s / 100 Poss,Assisted Above Break 3s / 100 Poss,pos,num,"The number of assisted above the break 3s made by the player or team, per 100 possessions played."
+atb3FgmAP40,aFGM/40,ATB3 aFGM/40,Assisted Above Break 3s / 40 Mins,Assisted Above Break 3s / 40 Mins,pos,num,"The number of assisted above the break 3s made by the player or team, per 40 minutes played."
+atb3FgmAPg,aFGM/G,ATB3 aFGM/G,Assisted Above Break 3s / Game,Assisted Above Break 3s / Game,pos,num,"The number of assisted above the break 3s made by the player or team, per game."
+atb3FgmS01,FGM,ATB3 FGM (0-10s),ATB 3s FGM (0-10s),Above Break 3s FGMs with 0-10 Secs on Shot Clock,pos,int,The total number of field goals made on above the break 3s taken with 0 - 10 seconds remaining on the shot clock.
+atb3FgmS12,FGM,ATB3 FGM (10-20s),ATB 3s FGM (10-20s),Above Break 3s FGMs with 10-20 Secs on Shot Clock,pos,int,The total number of field goals made on above the break 3s taken with 10 - 20 seconds remaining on the shot clock.
+atb3FgmS23,FGM,ATB3 FGM (20-30s),ATB 3s FGM (20-30s),Above Break 3s FGMs with 20-30 Secs on Shot Clock,pos,int,The total number of field goals made on above the break 3s taken with 20 - 30 seconds remaining on the shot clock.
+atb3FgmU,uFGM,ATB3 uFGM,,,,,
+atb3Orb,ORB,ATB3 ORB,Above Break 3s Off Rebounds,Above Break 3s Offensive Rebounds,pos,int,The total number of offensive rebounds grabbed on the team's missed above the break 3s.
+atb3OrbChnc,CHNC,ATB3 ORB CHNC,Above Break 3s Off Rebound Chances,Above Break 3s Offensive Rebound Chances,pos,int,The total number of offensive rebounds chances (offensive rebounds grabbed plus opponent defensive rebounds) on the team's missed above the break 3s.
+atb3OrbPct,ORB%,ATB3 ORB%,Above Break 3s Off Rebound Pct,Above Break 3s Offensive Rebounding Percentage,pos,pct,Percentage of the team's missed above the break 3s that were offensive rebounded by the team.
+atb3Reb,REB,ATB3 REB,Above Break 3s Rebounds,Above Break 3s Rebounds,pos,int,The total number of rebounds grabbed on the team's and opponent's missed above the break 3s.
+atb3RebChnc,CHNC,ATB3 REB CHNC,Above Break 3s Rebound Chances,Above Break 3s Rebound Chances,pos,int,The total number of rebounds chances (rebounds grabbed plus opponent rebounds) on the team's and opponent's missed above the break 3s.
+atb3RebPct,REB%,ATB3 REB%,Above Break 3s Rebound Pct,Above Break 3s Rebounding Percentage,pos,pct,Percentage of the team's and opponent's missed above the break 3s that were rebounded by the team.
+atr2Ast,AST,ATR2 AST,At Rim Assists,At The Rim Assists,pos,int,"The total number of assists where the shooter scored at the rim, within 4.5 feet of the basket."
+atr2AstP100,AST/100,ATR2 AST/100,At Rim Assists / 100 Poss,At The Rim Assists / 100 Poss,pos,num,"The total number of assists per 100 possessions where the shooter scored at the rim, within 4.5 feet of the basket."
+atr2AstP40,AST/40,ATR2 AST/40,At Rim Assists / 40 Mins,At The Rim Assists / 40 Mins,pos,num,"The total number of assists per 40 minutes where the shooter scored at the rim, within 4.5 feet of the basket."
+atr2AstPg,AST/G,ATR2 AST/G,At Rim Assists / Game,At The Rim Assists / Game,pos,num,"The total number of assists per game where the shooter scored at the rim, within 4.5 feet of the basket."
+atr2AstdPct,ASTD%,ATR2 ASTD%,At Rim Assisted Pct,At The Rim Assisted Pct,pos,pct,"The percentage of shots made at the rim that were assisted, within 4.5 feet of the basket."
+atr2Drb,DRB,ATR2 DRB,At Rim Def Rebounds,At The Rim Defensive Rebounds,pos,int,The total number of defensive rebounds grabbed on opponent's missed shots at the rim.
+atr2DrbChnc,CHNC,ATR2 DRB CHNC,At Rim Def Rebound Chances,At The Rim Defensive Rebound Chances,pos,int,The total number of defensive rebounds chances (defensive rebounds grabbed plus opponent offensive rebounds) on opponent's missed shots at the rim.
+atr2DrbPct,DRB%,ATR2 DRB%,At Rim Def Rebound Pct,At The Rim Defensive Rebounding Percentage,pos,pct,Percentage of the opponent's missed shots at the rim that were defensive rebounded by the team.
+atr2FgPct,FG%,ATR2 FG%,At Rim FG%,At The Rim FG%,pos,pct,"Field goal percentage at the rim, within 4.5 feet of the basket."
+atr2FgPctS01,FG%,ATR2 FG% (0-10s),ATR2 FG% (0-10s on Shot Clock),At The Rim FG% with 0-10 Secs on Shot Clock,pos,pct,Field goal percentage on shots taken at the rim with 0 - 10 seconds remaining on the shot clock.
+atr2FgPctS12,FG%,ATR2 FG% (10-20s),ATR2 FG% (10-20s on Shot Clock),At The Rim FG% with 10-20 Secs on Shot Clock,pos,pct,Field goal percentage on shots taken at the rim with 10 - 20 seconds remaining on the shot clock.
+atr2FgPctS23,FG%,ATR2 FG% (20-30s),ATR2 FG% (20-30s on Shot Clock),At The Rim FG% with 20-30 Secs on Shot Clock,pos,pct,Field goal percentage on shots taken at the rim with 20 - 30 seconds remaining on the shot clock.
+atr2Fga,FGA,ATR2 FGA,At Rim FGA,At The Rim FGA,pos,int,"Field goal attempts at the rim, within 4.5 feet of the basket."
+atr2FgaFreq,FGA%,ATR2 FGA%,At Rim FGA%,At The Rim FGA%,pos,pct,"Percentage of shots taken at the rim, within 4.5 feet of the basket."
+atr2FgaFreqAllS01,FGA%,ATR2 FGA% (0-10s) A,At Rim FGA% (0-10s) % All,At The Rim FGA% (0-10s) % of all shots,pos,pct,Percentage of all shots taken that were at the rim with 0 - 10 seconds remaining on the shot clock.
+atr2FgaFreqAllS12,FGA%,ATR2 FGA% (10-20s) A,At Rim FGA% (10-20s) % All,At The Rim FGA% (10-20s) % of all shots,pos,pct,Percentage of all shots taken that were at the rim with 10 - 20 seconds remaining on the shot clock.
+atr2FgaFreqAllS23,FGA%,ATR2 FGA% (20-30s) A,At Rim FGA% (20-30s) % All,At The Rim FGA% (20-30s) % of all shots,pos,pct,Percentage of all shots taken that were at the rim with 20 - 30 seconds remaining on the shot clock.
+atr2FgaFreqClockS01,FGA%,ATR2 FGA% (0-10s) C,At Rim FGA% (0-10s) % Clock,At The Rim FGA% (0-10s) % of 0-10s shots,pos,pct,Percentage of all shots taken with 0 - 10 seconds remaining on the shot clock that were at the rim.
+atr2FgaFreqClockS12,FGA%,ATR2 FGA% (10-20s) C,At Rim FGA% (10-20s) % Clock,At The Rim FGA% (10-20s) % of 10-20s shots,pos,pct,Percentage of all shots taken with 10 - 20 seconds remaining on the shot clock that were at the rim.
+atr2FgaFreqClockS23,FGA%,ATR2 FGA% (20-30s) C,At Rim FGA% (20-30s) % Clock,At The Rim FGA% (20-30s) % of 20-30s shots,pos,pct,Percentage of all shots taken with 20 - 30 seconds remaining on the shot clock that were at the rim.
+atr2FgaFreqZoneS01,FGA%,ATR2 FGA% (0-10s) Z,At Rim FGA% (0-10s) % ATR,At The Rim FGA% (0-10s) % of ATR,pos,pct,Percentage of all shots at the rim that were taken with 0 - 10 seconds remaining on the shot clock.
+atr2FgaFreqZoneS12,FGA%,ATR2 FGA% (10-20s) Z,At Rim FGA% (10-20s) % ATR,At The Rim FGA% (10-20s) % of ATR,pos,pct,Percentage of all shots at the rim that were taken with 10 - 20 seconds remaining on the shot clock.
+atr2FgaFreqZoneS23,FGA%,ATR2 FGA% (20-30s) Z,At Rim FGA% (20-30s) % ATR,At The Rim FGA% (20-30s) % of ATR,pos,pct,Percentage of all shots at the rim that were taken with 20 - 30 seconds remaining on the shot clock.
+atr2FgaP100,FGA/100,ATR2 FGA/100,At Rim FGA / 100,At The Rim FGA / 100 Poss,pos,num,Field goal attempts at the rim (within 4.5 feet of the basket) per 100 possessions played.
+atr2FgaP40,FGA/40,ATR2 FGA/40,At Rim FGA / 40,At The Rim FGA / 40 Mins,pos,num,Field goal attempts at the rim (within 4.5 feet of the basket) per 40 minutes played.
+atr2FgaPg,FGA/G,ATR2 FGA/G,At Rim FGA / Game,At The Rim FGA / Game,pos,num,Field goal attempts at the rim (within 4.5 feet of the basket) per game.
+atr2FgaS01,FGA,ATR2 FGA (0-10s),At Rim FGA (0-10s),At The Rim FGAs with 0-10 Secs on Shot Clock,pos,int,The total number of field goal attempts at the rim taken with 0 - 10 seconds remaining on the shot clock.
+atr2FgaS12,FGA,ATR2 FGA (10-20s),At Rim FGA (10-20s),At The Rim FGAs with 10-20 Secs on Shot Clock,pos,int,The total number of field goal attempts at the rim taken with 10 - 20 seconds remaining on the shot clock.
+atr2FgaS23,FGA,ATR2 FGA (20-30s),At Rim FGA (20-30s),At The Rim FGAs with 20-30 Secs on Shot Clock,pos,int,The total number of field goal attempts at the rim taken with 20 - 30 seconds remaining on the shot clock.
+atr2Fgm,FGM,ATR2 FGM,At Rim FGM,At The Rim FGM,pos,int,Field goals made at the rim (within 4.5 feet of the basket).
+atr2FgmA,aFGM,ATR2 aFGM,Assisted Shots At Rim,Assisted Shots At Rim,pos,int,The total number of assisted shots at the rim made by the player or team.
+atr2FgmAP100,aFGM/100,ATR2 aFGM/100,Assisted Shots At Rim / 100 Poss,Assisted Shots At Rim / 100 Poss,pos,num,"Team: The number of assisted shots at the rim (within 4.5 feet of the basket) made by the team, per 100 possessions played.,  Player: The number of assisted shots at the rim made by the player, per 100 possessions played."
+atr2FgmAP40,aFGM/40,ATR2 aFGM/40,Assisted Shots At Rim / 40 Mins,Assisted Shots At Rim / 40 Mins,pos,num,"Team: The number of assisted shots at the rim (within 4.5 feet of the basket) made by the team, per 40 minutes played.,  Player: The number of assisted shots at the rim made by the player, per 40 minutes played."
+atr2FgmAPg,aFGM/G,ATR2 aFGM/G,Assisted Shots At Rim / Game,Assisted Shots At Rim / Game,pos,num,"Team: The number of assisted shots at the rim (within 4.5 feet of the basket) made by the team, per game.,  Player: The number of assisted shots at the rim made by the player, per game."
+atr2FgmS01,FGM,ATR2 FGM (0-10s),At Rim FGM (0-10s),At The Rim FGMs with 0-10 Secs on Shot Clock,pos,int,The total number of field goals made at the rim taken with 0 - 10 seconds remaining on the shot clock.
+atr2FgmS12,FGM,ATR2 FGM (10-20s),At Rim FGM (10-20s),At The Rim FGMs with 10-20 Secs on Shot Clock,pos,int,The total number of field goals made at the rim taken with 10 - 20 seconds remaining on the shot clock.
+atr2FgmS23,FGM,ATR2 FGM (20-30s),At Rim FGM (20-30s),At The Rim FGMs with 20-30 Secs on Shot Clock,pos,int,The total number of field goals made at the rim taken with 20 - 30 seconds remaining on the shot clock.
+atr2FgmU,uFGM,ATR2 uFGM,Unassisted Shots At Rim,Unassisted Shots At Rim,pos,int,"Team: The total number of unassisted shots at the rim (within 4.5 feet of the basket) made by the team.,  Player: The total number of unassisted shots at the rim made by the player."
+atr2FgmUP100,uFGM/100,ATR2 uFGM/100,Unassisted Shots At Rim / 100 Poss,Unassisted Shots At Rim / 100 Poss,pos,num,"Team: The number of unassisted shots at the rim (within 4.5 feet of the basket) made by the team, per 100 possessions played.,  Player: The number of unassisted shots at the rim made by the player, per 100 possessions played."
+atr2FgmUP40,uFGM/40,ATR2 uFGM/40,Unassisted Shots At Rim / 40 Mins,Unassisted Shots At Rim / 40 Mins,pos,num,"Team: The number of unassisted shots at the rim (within 4.5 feet of the basket) made by the team, per 40 minutes played.,  Player: The number of unassisted shots at the rim made by the player, per 40 minutes played."
+atr2FgmUPg,uFGM/G,ATR2 uFGM/G,Unassisted Shots At Rim / Game,Unassisted Shots At Rim / Game,pos,num,"Team: The number of unassisted shots at the rim (within 4.5 feet of the basket) made by the team, per game.,  Player: The number of unassisted shots at the rim made by the player, per game."
+atr2Orb,ORB,ATR2 ORB,At Rim Off Rebounds,At The Rim Offensive Rebounds,pos,int,The total number of offensive rebounds grabbed on the team's missed shots at the rim.
+atr2OrbChnc,CHNC,ATR2 ORB CHNC,At Rim Off Rebound Chances,At The Rim Offensive Rebound Chances,pos,int,The total number of offensive rebounds chances (offensive rebounds grabbed plus opponent defensive rebounds) on the team's missed shots at the rim.
+atr2OrbPct,ORB%,ATR2 ORB%,At Rim Off Rebound Pct,At The Rim Offensive Rebounding Percentage,pos,pct,Percentage of the team's missed shots at the rim that were offensive rebounded by the team.
+atr2Reb,REB,ATR2 REB,At Rim Rebounds,At The Rim Rebounds,pos,int,The total number of rebounds grabbed on the team's and opponent's missed shots at the rim.
+atr2RebChnc,CHNC,ATR2 REB CHNC,At Rim Rebound Chances,At The Rim Rebound Chances,pos,int,The total number of rebounds chances (rebounds grabbed plus opponent rebounds) on the team's and opponent's missed shots at the rim.
+atr2RebPct,REB%,ATR2 REB%,At Rim Rebound Pct,At The Rim Rebounding Percentage,pos,pct,Percentage of the team's and opponent's missed shots at the rim that were rebounded by the team.
+avgPoss,,,,,,,
+behindHoopFgPct,FG%,BH FG%,Behind The Hoop FG%,Behind The Hoop FG%,pos,pct,Field goal percentage on shots taken behind the hoop.
+behindHoopFga,FGA,BH FGA,Behind The Hoop FGA,Behind The Hoop FGA,pos,int,Field goal attempts taken behind the hoop.
+behindHoopFgaFreq,FGA%,BH FGA%,Behind The Hoop FGA%,Behind The Hoop FGA%,pos,pct,Percentage of shots taken behind the hoop.
+behindHoopFgaP100,FGA/100,BH FGA/100,Behind The Hoop FGA / 100 Poss,Behind The Hoop FGA / 100 Poss,pos,num,Field goal attempts taken behind the hoop per 100 possessions played.
+behindHoopFgaP40,FGA/40,BH FGA/40,Behind The Hoop FGA / 40 Mins,Behind The Hoop FGA / 40 Mins,pos,num,Field goal attempts taken behind the hoop per 40 minutes played.
+behindHoopFgaPg,FGA/G,BH FGA/G,Behind The Hoop FGA / Game,Behind The Hoop FGA / Game,pos,num,Field goal attempts taken behind the hoop per game.
+behindHoopFgm,FGM,BH FGM,Behind The Hoop FGM,Behind The Hoop FGM,pos,int,Field goals made on shots taken behind the hoop.
+benchPts,BENCH,BENCH,Bench Points,Bench Points,pos,int,The total number of bench points.
+benchPtsP100,BENCH/100,BENCH/100,Bench / 100 Poss,Bench Points / 100 Poss,pos,num,An estimate of the number of bench points per 100 possessions played.
+benchPtsP40,BENCH/40,BENCH/40,Bench / 40 Mins,Bench Points / 40 Mins,pos,num,The number of bench points per 40 minutes played.
+benchPtsPg,BENCH/G,BENCH/G,Bench / Game,Bench Points / Game,pos,num,The number of bench points per game.
+blk,BLK,BLK,Blocks,Blocks,pos,int,The total number of blocks.
+blkP100,BLK/100,BLK/100,Blocks / 100 Poss,Blocks / 100 Poss,pos,num,An estimate of the number of blocks per 100 possessions played.
+blkP40,BLK/40,BLK/40,Blocks / 40 Mins,Blocks / 40 Mins,pos,num,The number of blocks per 40 minutes played.
+blkPct,BLK%,BLK%,Block Pct,Block Percentage,pos,pct,"Team: Percentage of the opponent's two-point field goal attempts blocked by the team.,  Player: An estimate of the percentage of opponent two-point field goal attempts blocked by the player while he was on the floor."
+blkPerPf,BLK/PF,BLK/PF,Blocks / PF,Blocks / Personal Foul,pos,ratio,The ratio of blocks to personal fouls committed by the player or team.
+blkPg,BLK/G,BLK/G,Blocks / Game,Blocks / Game,pos,num,The number of blocks per game.
+blkd,BLKD,BLKD,Blocked,Blocked,neg,int,The total number of times blocked.
+blkdP100,BLKD/100,BLKD/100,Blocked / 100 Poss,Blocked / 100 Poss,neg,num,An estimate of the number of times blocked per 100 possessions played.
+blkdP40,BLKD/40,BLKD/40,Blocked / 40 Mins,Blocked / 40 Mins,neg,num,The number of times blocked per 40 minutes played.
+blkdPerFga,BLKD/FGA,BLKD/FGA,Blocked / FGA,Blocked / FGA,pos,ratio,
+blkdPg,BLKD/G,BLKD/G,Blocked / Game,Blocked / Game,neg,num,The number of times blocked per game.
+c3Ast,AST,C3 AST,Corner 3s Assists,Corner 3s Assists,pos,int,The total number of assists where the shooter scored a corner 3.
+c3AstP100,AST/100,C3 AST/100,Corner 3s Assists / 100 Poss,Corner 3s Assists / 100 Poss,pos,num,The total number of assists per 100 possessions where the shooter scored a corner 3.
+c3AstP40,AST/40,C3 AST/40,Corner 3s Assists / 40 Mins,Corner 3s Assists / 40 Mins,pos,num,The total number of assists per 40 minutes where the shooter scored a corner 3.
+c3AstPg,AST/G,C3 AST/G,Corner 3s Assists / Game,Corner 3s Assists / Game,pos,num,The total number of assists per game where the shooter scored a corner 3.
+c3AstdPct,ASTD%,C3 ASTD%,Corner 3s Assisted Pct,Corner 3s Assisted Pct,pos,pct,The percentage of shots made on corner 3s that were assisted.
+c3Drb,DRB,C3 DRB,Corner 3s Def Rebounds,Corner 3s Defensive Rebounds,pos,int,The total number of defensive rebounds grabbed on opponent's missed corner 3s.
+c3DrbChnc,CHNC,C3 DRB CHNC,Corner 3s Def Rebound Chances,Corner 3s Defensive Rebound Chances,pos,int,The total number of defensive rebounds chances (defensive rebounds grabbed plus opponent offensive rebounds) on opponent's missed corner 3s.
+c3DrbPct,DRB%,C3 DRB%,Corner 3s Def Rebound Pct,Corner 3s Defensive Rebounding Percentage,pos,pct,Percentage of the opponent's missed corner 3s that were defensive rebounded by the team.
+c3FgPct,FG%,C3 FG%,Corner 3s FG%,Corner 3s FG%,pos,pct,Field goal percentage on corner 3-pointers.
+c3FgPctS01,FG%,C3 FG% (0-10s),Corner 3s FG% (0-10s on Shot Clock),Corner 3s FG% with 0-10 Secs on Shot Clock,pos,pct,Field goal percentage on corner 3s taken with 0 - 10 seconds remaining on the shot clock.
+c3FgPctS12,FG%,C3 FG% (10-20s),Corner 3s FG% (10-20s on Shot Clock),Corner 3s FG% with 10-20 Secs on Shot Clock,pos,pct,Field goal percentage on corner 3s taken with 10 - 20 seconds remaining on the shot clock.
+c3FgPctS23,FG%,C3 FG% (20-30s),Corner 3s FG% (20-30s on Shot Clock),Corner 3s FG% with 20-30 Secs on Shot Clock,pos,pct,Field goal percentage on corner 3s taken with 20 - 30 seconds remaining on the shot clock.
+c3Fga,FGA,C3 FGA,CNR 3s FGA,Corner 3s FGA,pos,int,Field goal attempts on corner 3-pointers.
+c3FgaFreq,FGA%,C3 FGA%,CNR 3s FGA%,Corner 3s FGA%,pos,pct,Percentage of shots taken as corner 3-pointers.
+c3FgaFreqAllS01,FGA%,C3 FGA% (0-10s) A,CNR 3s FGA% (0-10s) % All,Corner 3s FGA% (0-10s) % of all shots,pos,pct,Percentage of all shots taken that were corner 3s with 0 - 10 seconds remaining on the shot clock.
+c3FgaFreqAllS12,FGA%,C3 FGA% (10-20s) A,CNR 3s FGA% (10-20s) % All,Corner 3s FGA% (10-20s) % of all shots,pos,pct,Percentage of all shots taken that were corner 3s with 10 - 20 seconds remaining on the shot clock.
+c3FgaFreqAllS23,FGA%,C3 FGA% (20-30s) A,CNR 3s FGA% (20-30s) % All,Corner 3s FGA% (20-30s) % of all shots,pos,pct,Percentage of all shots taken that were corner 3s with 20 - 30 seconds remaining on the shot clock.
+c3FgaFreqClockS01,FGA%,C3 FGA% (0-10s) C,CNR 3s FGA% (0-10s) % Clock,Corner 3s FGA% (0-10s) % of 0-10s shots,pos,pct,Percentage of all shots taken with 0 - 10 seconds remaining on the shot clock that were corner 3s.
+c3FgaFreqClockS12,FGA%,C3 FGA% (10-20s) C,CNR 3s FGA% (10-20s) % Clock,Corner 3s FGA% (10-20s) % of 10-20s shots,pos,pct,Percentage of all shots taken with 10 - 20 seconds remaining on the shot clock that were corner 3s.
+c3FgaFreqClockS23,FGA%,C3 FGA% (20-30s) C,CNR 3s FGA% (20-30s) % Clock,Corner 3s FGA% (20-30s) % of 20-30s shots,pos,pct,Percentage of all shots taken with 20 - 30 seconds remaining on the shot clock that were corner 3s.
+c3FgaFreqZoneS01,FGA%,C3 FGA% (0-10s) Z,CNR 3s FGA% (0-10s) % CNR 3s,Corner 3s FGA% (0-10s) % of ATR,pos,pct,Percentage of all corner 3s that were taken with 0 - 10 seconds remaining on the shot clock.
+c3FgaFreqZoneS12,FGA%,C3 FGA% (10-20s) Z,CNR 3s FGA% (10-20s) % CNR 3s,Corner 3s FGA% (10-20s) % of ATR,pos,pct,Percentage of all corner 3s that were taken with 10 - 20 seconds remaining on the shot clock.
+c3FgaFreqZoneS23,FGA%,C3 FGA% (20-30s) Z,CNR 3s FGA% (20-30s) % CNR 3s,Corner 3s FGA% (20-30s) % of ATR,pos,pct,Percentage of all corner 3s that were taken with 20 - 30 seconds remaining on the shot clock.
+c3FgaP100,FGA/100,C3 FGA/100,CNR 3s FGA / 100,Corner 3s FGA / 100 Poss,pos,num,Field goal attempts on corner 3s per 100 possessions played.
+c3FgaP40,FGA/40,C3 FGA/40,CNR 3s FGA / 40,Corner 3s FGA / 40 Mins,pos,num,Field goal attempts on corner 3s per 40 minutes played.
+c3FgaPg,FGA/G,C3 FGA/G,CNR 3s FGA / Game,Corner 3s FGA / Game,pos,num,Field goal attempts on corner 3s per game.
+c3FgaS01,FGA,C3 FGA (0-10s),CNR 3s FGA (0-10s),Corner 3s FGAs with 0-10 Secs on Shot Clock,pos,int,The total number of field goal attempts on corner 3s taken with 0 - 10 seconds remaining on the shot clock.
+c3FgaS12,FGA,C3 FGA (10-20s),CNR 3s FGA (10-20s),Corner 3s FGAs with 10-20 Secs on Shot Clock,pos,int,The total number of field goal attempts on corner 3s taken with 10 - 20 seconds remaining on the shot clock.
+c3FgaS23,FGA,C3 FGA (20-30s),CNR 3s FGA (20-30s),Corner 3s FGAs with 20-30 Secs on Shot Clock,pos,int,The total number of field goal attempts on corner 3s taken with 20 - 30 seconds remaining on the shot clock.
+c3Fgm,FGM,C3 FGM,CNR 3s FGM,Corner 3s FGM,pos,int,The total number of field goals made on corner 3s.
+c3FgmA,aFGM,C3 aFGM,Assisted Corner 3s,Assisted Corner 3s,pos,int,The total number of assisted corner 3-pointers made by the player or team.
+c3FgmAP100,aFGM/100,C3 aFGM/100,Assisted Corner 3s / 100 Poss,Assisted Corner 3s / 100 Poss,pos,num,"The number of assisted corner 3-pointers made by the player or team, per 100 possessions played."
+c3FgmAP40,aFGM/40,C3 aFGM/40,Assisted Corner 3s / 40 Mins,Assisted Corner 3s / 40 Mins,pos,num,"The number of assisted corner 3-pointers made by the player or team, per 40 minutes played."
+c3FgmAPg,aFGM/G,C3 aFGM/G,Assisted Corner 3s / Game,Assisted Corner 3s / Game,pos,num,"The number of assisted corner 3-pointers made by the player or team, per game."
+c3FgmS01,FGM,C3 FGM (0-10s),CNR 3s FGM (0-10s),Corner 3s FGMs with 0-10 Secs on Shot Clock,pos,int,The total number of field goals made on corner 3s taken with 0 - 10 seconds remaining on the shot clock.
+c3FgmS12,FGM,C3 FGM (10-20s),CNR 3s FGM (10-20s),Corner 3s FGMs with 10-20 Secs on Shot Clock,pos,int,The total number of field goals made on corner 3s taken with 10 - 20 seconds remaining on the shot clock.
+c3FgmS23,FGM,C3 FGM (20-30s),CNR 3s FGM (20-30s),Corner 3s FGMs with 20-30 Secs on Shot Clock,pos,int,The total number of field goals made on corner 3s taken with 20 - 30 seconds remaining on the shot clock.
+c3FgmU,uFGM,C3 uFGM,,,,,
+c3Orb,ORB,C3 ORB,Corner 3s Off Rebounds,Corner 3s Offensive Rebounds,pos,int,The total number of offensive rebounds grabbed on the team's missed corner 3s.
+c3OrbChnc,CHNC,C3 ORB CHNC,Corner 3s Off Rebound Chances,Corner 3s Offensive Rebound Chances,pos,int,The total number of offensive rebounds chances (offensive rebounds grabbed plus opponent defensive rebounds) on the team's missed corner 3s.
+c3OrbPct,ORB%,C3 ORB%,Corner 3s Off Rebound Pct,Corner 3s Offensive Rebounding Percentage,pos,pct,Percentage of the team's missed corner 3s that were offensive rebounded by the team.
+c3Reb,REB,C3 REB,Corner 3s Rebounds,Corner 3s Rebounds,pos,int,The total number of rebounds grabbed on the team's and opponent's missed corner 3s.
+c3RebChnc,CHNC,C3 REB CHNC,Corner 3s Rebound Chances,Corner 3s Rebound Chances,pos,int,The total number of rebounds chances (rebounds grabbed plus opponent rebounds) on the team's and opponent's missed corner 3s.
+c3RebPct,REB%,C3 REB%,Corner 3s Rebound Pct,Corner 3s Rebounding Percentage,pos,pct,Percentage of the team's and opponent's missed corner 3s that were rebounded by the team.
+cPct,C%,% at C,% Minutes at Center,% Minutes at Center,pos,pct,"An estimate of the percentage of a player's minutes played at Center. Estimates are derived solely from player height and Guard, Forward, Center positional designations. Please refer to each team's positional rankings, and interpret and utilize positional estimates with a grain of salt."
+cSMins,,,,,,,
+dFirstChnc,,,,,,,
+dPbkChnc,,,,,,,
+dPoss,,,,,,,
+dPossTm,,,,,,,
+dSecsFirstChnc,,,,,,,
+dSecsPbkChnc,,,,,,,
+dSecsPerFirstChnc,S/CHNC,S/CHNC D,Avg Seconds / D Chance,Average Seconds / Defensive Chance,pos,num,
+dSecsPerPbkChnc,S/PUT,S/PUT D,Avg Seconds / D Putback,Average Seconds / Defensive Putback,pos,num,
+dSecsPerPoss,S/POSS,S/POSS D,Avg Seconds / D Poss,Average Seconds / Defensive Poss,pos,num,
+dSecsPoss,,,,,,,
+defChnc,DEF CHNC,DEF CHNC,,,,,
+defChncStopPct,DEF CHNC STOPS,DEF CHNC STOPS,,,,,
+defChncStops,DEF CHNC STOP%,DEF CHNC STOP%,,,,,
+defPoss,DEF POSS,DEF POSS,,,,,
+defPossStopPct,DEF POSS STOP%,DEF POSS STOP%,,,,,
+defPossStops,DEF POSS STOPS,DEF POSS STOPS,,,,,
+dppp,PPP,DPPP,Defensive PPP,Defensive PPP,neg,num2,
+drb,DRB,DRB,Defensive Rebounds,Defensive Rebounds,pos,int,The total number of defensive rebounds.
+drbAgst,,,,,,,
+drbChnc,CHNC,DRB CHNC,DRB Chances,DRB Chances,pos,int,
+drbFg,DRB,DRBFG,DRB off FGs,DRB off FGs,pos,int,Total number of defensive rebounds (defensive rebounds plus opponent offensive rebounds) off missed field goals.
+drbFgChnc,CHNC,DRBFG CHNC,DRB Chances off FGs,DRB Chances off FGs,pos,int,Total number of defensive rebound opportunities (defensive rebounds plus opponent offensive rebounds) off missed field goals.
+drbFgP100,DRB/100,DRBFG/100,DRB off FGs / 100 Poss,DRB off FGs / 100 Poss,pos,num,The number of defensive rebounds per 100 possessions (defensive rebounds plus opponent offensive rebounds) off missed field goals.
+drbFgP40,DRB/40,DRBFG/40,DRB off FGs / 40 Mins,DRB off FGs / 40 Mins,pos,num,The number of defensive rebounds per 40 minutes (defensive rebounds plus opponent offensive rebounds) off missed field goals.
+drbFgPct,DRB%,DRBFG%,DRB% off FGs,Defensive Rebound Percentage on missed FGs,pos,pct,The percentage of opponent's missed field goals a player grabbed while he was on the floor.
+drbFgPg,DRB/G,DRBFG/G,DRB off FGs / Game,DRB off FGs / Game,pos,num,The number of defensive rebounds per game (defensive rebounds plus opponent offensive rebounds) off missed field goals.
+drbFt,DRB,DRBFT,DRB off FTs,DRB off FTs,pos,int,Total number of defensive rebounds (defensive rebounds plus opponent offensive rebounds) off missed free throws.
+drbFtChnc,CHNC,DRBFT CHNC,DRB Chances off FTs,DRB Chances off FTs,pos,int,Total number of defensive rebound opportunities (defensive rebounds plus opponent offensive rebounds) off missed free throws.
+drbFtP100,DRB/100,DRBFT/100,DRB off FTs / 100 Poss,DRB off FTs / 100 Poss,pos,num,The number of defensive rebounds per 100 possessions (defensive rebounds plus opponent offensive rebounds) off missed free throws.
+drbFtP40,DRB/40,DRBFT/40,DRB off FTs / 40 Mins,DRB off FTs / 40 Mins,pos,num,The number of defensive rebounds per 40 minutes (defensive rebounds plus opponent offensive rebounds) off missed free throws.
+drbFtPct,DRB%,DRBFT%,DRB% off FTs,Defensive Rebound Percentage on missed FTs,pos,pct,The percentage of opponent's missed free throws a player grabbed while he was on the floor.
+drbFtPg,DRB/G,DRBFT/G,DRB off FTs / Game,DRB off FTs / Game,pos,num,The number of defensive rebounds per game (defensive rebounds plus opponent offensive rebounds) off missed free throws.
+drbP100,DRB/100,DRB/100,DRebs / 100 Poss,Defensive Rebounds / 100 Poss,pos,num,An estimate of the number of defensive rebounds per 100 possessions played.
+drbP40,DRB/40,DRB/40,DRebs / 40 Mins,Defensive Rebounds / 40 Mins,pos,num,The number of defensive rebounds per 40 minutes played.
+drbPct,DRB%,DRB%,Def Rebound Pct,Defensive Rebound Percentage,pos,pct,"Team: Percentage of the team's missed shots that were defensive rebounded.,  Player: An estimate of the percentage of available defensive rebounds a player grabbed while he was on the floor."
+drbPg,DRB/G,DRB/G,DRebs / Game,Defensive Rebounds / Game,pos,num,The number of defensive rebounds per game.
+drbTm,,TM DRB,,,,,
+drtg,DRtg,DRtg,Defensive Rating,Defensive Rating,neg,num,
+drtgAdj,DRtg (Adj*),DRtg (Adj*),Defensive Rating (Adj*),Adjusted Defensive Rating,neg,num,
+drtgAdjGap,--->,DRtg Adj,Adjustment to DRtg,Adjustment to DRtg,neg,num,
+dunkAst,AST,DUNK AST,Dunk Assists,Dunk Assists,pos,int,The total number of assists by the player or team where the shooter dunked.
+dunkAstdPct,ASTD%,DUNK ASTD%,Dunk Assisted Pct,At Rim Assisted Pct,pos,pct,The percentage of a player or team's dunks that were assisted.
+dunkFga,FGA,DUNK FGA,Dunk Attempts,Dunk Attempts,pos,int,The total number of dunk attempts by the player or team.
+dunkFgm,FGM,DUNK FGM,Dunks Made,Dunks Made,pos,int,The total number of dunks made by the player or team.
+dunkFgmA,aFGM,DUNK aFGM,Assisted Dunks,Assisted Dunks,pos,int,The total number of assisted dunks made by the player or team.
+dunkFgmAP100,aFGM/100,DUNK aFGM/100,Assisted Dunks / 100 Poss,Assisted Dunks / 100 Poss,pos,num,"The number of assisted dunks made by the player or team, per 100 possessions played."
+dunkFgmAP40,aFGM/40,DUNK aFGM/40,Assisted Dunks / 40 Mins,Assisted Dunks / 40 Mins,pos,num,"The number of assisted dunks made by the player or team, per 40 minutes played."
+dunkFgmAPg,aFGM/G,DUNK aFGM/G,Assisted Dunks / Game,Assisted Dunks / Game,pos,num,"The number of assisted dunks made by the player or team, per game."
+dunkFgmU,uFGM,DUNK uFGM,Unassisted Dunks,Unassisted Dunks,pos,int,The total number of unassisted dunks made by the player or team.
+dunkFgmUP100,uFGM/100,DUNK uFGM/100,Unassisted Dunks / 100 Poss,Unassisted Dunks / 100 Poss,pos,num,"The number of unassisted dunks made by the player or team, per 100 possessions played."
+dunkFgmUP40,uFGM/40,DUNK uFGM/40,Unassisted Dunks / 40 Mins,Unassisted Dunks / 40 Mins,pos,num,"The number of unassisted dunks made by the player or team, per 40 minutes played."
+dunkFgmUPg,uFGM/G,DUNK uFGM/G,Unassisted Dunks / Game,Unassisted Dunks / Game,pos,num,"The number of unassisted dunks made by the player or team, per game."
+eff,EFF,EFF,Efficiency,Player Efficiency,pos,num,(PTS + AST + BLK + STL + Fouls Drawn + REB) - (TOV + BLKD + PF + TF + (2PA - 2PM) + (3PA - 3PM) + (FTA - FTM)).
+efgPct,eFG%,eFG%,Effective FG%,Effective Field Goal Percentage,pos,pct,The player or team's field goal percentage taking into account the additional point from 3s.
+efgPctAdj,eFG% (Adj*),eFG% (Adj*),Effective FG% (Adj*),Adjusted Effective Field Goal Percentage,pos,pct,
+efgPctAdjGap,--->,eFG% Adj,Adjustment to eFG%,Adjustment to eFG%,pos,pct,
+efgPctS01,,,,,,,
+efgPctS12,,,,,,,
+efgPctS23,,,,,,,
+fbpts,FBP,FBP,Fast Break Points,Fast Break Points,pos,int,The total number of fast break points.
+fbptsP100,PTS/100,FBPTS PTS/100,FB Pts / 100 Poss,Fast Break Points / 100 Poss,pos,num,An estimate of the number of fast break points per 100 possessions played.
+fbptsP40,PTS/40,FBPTS PTS/40,FB Pts / 40 Mins,Fast Break Points / 40 Mins,pos,num,The number of fast break points per 40 minutes played.
+fbptsPctPts,%FBP,%FBP,% Pts on Fast Break,Fast Break Points % of Total Points,pos,pct,The percentage of all points scored by the player or team that were fast break points.
+fbptsPg,PTS/G,FBPTS PTS/G,FB Pts / Game,Fast Break Points / Game,pos,num,The number of fast break points per game.
+fflDrawn,FFLD,FFLD,FFLs Drawn,Floor Fouls Drawn,pos,int,The total number of floor fouls drawn.
+fflDrawnP100,FFLD/100,FFLD/100,FFLs Drawn / 100 Poss,Floor Fouls Drawn / 100 Poss,pos,num,The number of floor fouls drawn per 100 possessions.
+fflDrawnP40,FFLD/40,FFLD/40,FFLs Drawn / 40 Mins,Floor Fouls Drawn / 40 Mins,pos,num,The number of floor fouls drawn per 40 minutes.
+fflDrawnPct,FFLD%,FFLD%,Floor Fouled Pct,Floor Fouled Pct,pos,pct,The percentage of possessions where a floor foul was drawn.
+fflDrawnPg,FFLD/G,FFLD/G,FFLs Drawn / Game,Floor Fouls Drawn / Game,pos,num,The number of floor fouls drawn per game.
+fg2Pct,2P%,2P%,2-Point Pct,2-Point Percentage,pos,pct,Percentage of the player or team's 2-point field goal attempts that were made.
+fg2PctS01,2P%,2P% (0-10s),2P% (0 - 10 on Shot Clock),2P% (0 - 10 on Shot Clock),,,Percentage of the player or team's 2-point field goal attempts taken with 0 - 10 seconds remaining on the shot clock that were made.
+fg2PctS12,2P%,2P% (10-20s),2P% (20 - 30 on Shot Clock),2P% (20 - 30 on Shot Clock),,,Percentage of the player or team's 2-point field goal attempts taken with 10 - 20 seconds remaining on the shot clock that were made.
+fg2PctS23,2P%,2P% (20-30s),2P% (10 - 20 on Shot Clock),2P% (10 - 20 on Shot Clock),,,Percentage of the player or team's 2-point field goal attempts taken with 20 - 30 seconds remaining on the shot clock that were made.
+fg3Pct,3P%,3P%,3-Point Pct,3-Point Percentage,pos,pct,Percentage of the player or team's 3-point field goal attempts that were made.
+fg3PctS01,3P%,3P% (0-10s),3P% (0 - 10 on Shot Clock),3P% (0 - 10 on Shot Clock),,,Percentage of the player or team's 3-point field goal attempts taken with 0 - 10 seconds remaining on the shot clock that were made.
+fg3PctS12,3P%,3P% (10-20s),3P% (20 - 30 on Shot Clock),3P% (20 - 30 on Shot Clock),,,Percentage of the player or team's 3-point field goal attempts taken with 10 - 20 seconds remaining on the shot clock that were made.
+fg3PctS23,3P%,3P% (20-30s),3P% (10 - 20 on Shot Clock),3P% (10 - 20 on Shot Clock),,,Percentage of the player or team's 3-point field goal attempts taken with 20 - 30 seconds remaining on the shot clock that were made.
+fgPct,FG%,FG%,Field Goal Pct,Field Goal Percentage,pos,pct,The percentage of all field goal attempts by the player or team that were made.
+fgPctS01,FG%,FG% 0-10s,FG% (0 - 10 on Shot Clock),FG% (0 - 10 on Shot Clock),pos,pct,FG% 0-10s
+fgPctS12,FG%,FG% 10-20s,FG% (20 - 30 on Shot Clock),FG% (20 - 30 on Shot Clock),pos,pct,FG% 10-20s
+fgPctS23,FG%,FG% 20-30s,FG% (10 - 20 on Shot Clock),FG% (10 - 20 on Shot Clock),pos,pct,FG% 20-30s
+fga,FGA,FGA,FG Attempts,Field Goal Attempts,pos,int,The total number of field goal attempts.
+fga2,2PA,2PA,2-Point Attempts,2-Point Field Goal Attempts,pos,int,The total number of 2-point field goal attempts.
+fga2Agst,,,,,,,
+fga2P100,2PA/100,2PA/100,2PAs / 100 Poss,2-Point Field Goal Attempts / 100 Poss,pos,num,An estimate of the number of 2-point field goal attempts per 100 possessions played.
+fga2P40,2PA/40,2PA/40,2PAs / 40 Mins,2-Point Field Goal Attempts / 40 Mins,pos,num,The number of 2-point field goal attempts per 40 minutes played.
+fga2Pg,2PA/G,2PA/G,2PAs / Game,2-Point Field Goal Attempts / Game,pos,num,The number of 2-point field goal attempts per game.
+fga2S01,2PA,2PA (0-10s),2PAs (0-10 on Shot Clock),2PAs (0-10 on Shot Clock),pos,int,The total number of 2-point field goal attempts taken with 0 - 10 seconds remaining on the shot clock.
+fga2S12,2PA,2PA (10-20s),2PAs (10-20 on Shot Clock),2PAs (10-20 on Shot Clock),pos,int,The total number of 2-point field goal attempts taken with 10 - 20 seconds remaining on the shot clock.
+fga2S23,2PA,2PA (20-30s),2PAs (20-30 on Shot Clock),2PAs (20-30 on Shot Clock),pos,int,The total number of 2-point field goal attempts taken with 20 - 30 seconds remaining on the shot clock.
+fga3,3PA,3PA,3-Point Attempts,3-Point Field Goal Attempts,pos,int,The total number of 3-point field goal attempts.
+fga3Agst,,,,,,,
+fga3P100,3PA/100,3PA/100,3PAs / 100 Poss,3-Point Field Goal Attempts / 100 Poss,pos,num,An estimate of the number of 3-point field goal attempts per 100 possessions played.
+fga3P40,3PA/40,3PA/40,3PAs / 40 Mins,3-Point Field Goal Attempts / 40 Mins,pos,num,The number of 3-point field goal attempts per 40 minutes played.
+fga3Pg,3PA/G,3PA/G,3PAs / Game,3-Point Field Goal Attempts / Game,pos,num,The number of 3-point field goal attempts per game.
+fga3Rate,3PAr,3PAr,3-Point Att Rate,Three Point Attempt Rate,pos,pct,Percentage of the player or team's field goal attempts that were 3-point field goal attempts.
+fga3S01,3PA,3PA (0-10s),3PAs (0-10 on Shot Clock),3PAs (0-10 on Shot Clock),pos,int,The total number of 3-point field goal attempts taken with 0 - 10 seconds remaining on the shot clock.
+fga3S12,3PA,3PA (10-20s),3PAs (10-20 on Shot Clock),3PAs (10-20 on Shot Clock),pos,int,The total number of 3-point field goal attempts taken with 10 - 20 seconds remaining on the shot clock.
+fga3S23,3PA,3PA (20-30s),3PAs (20-30 on Shot Clock),3PAs (20-30 on Shot Clock),pos,int,The total number of 3-point field goal attempts taken with 20 - 30 seconds remaining on the shot clock.
+fgaAgst,,,,,,,
+fgaBox,,,,,,,
+fgaFreqAllS01,FGA%,FGA% (0-10s) A,FGA% (0-10s) % All,FGA% (0-10s) % of all shots,pos,pct,Percentage of all shots that were taken with 0 - 10 seconds remaining on the shot clock.
+fgaFreqAllS12,FGA%,FGA% (10-20s) A,FGA% (10-20s) % All,FGA% (10-20s) % of all shots,pos,pct,Percentage of all shots that were taken with 10 - 20 seconds remaining on the shot clock.
+fgaFreqAllS23,FGA%,FGA% (20-30s) A,FGA% (20-30s) % All,FGA% (20-30s) % of all shots,pos,pct,Percentage of all shots that were taken with 20 - 30 seconds remaining on the shot clock.
+fgaFreqThreesS01,FGA%,FGA% (0-10s) 3s,FGA% (0-10s) % 3s,FGA% (0-10s) % of all 3s,pos,pct,Percentage of all 3s that were taken with 0 - 10 seconds remaining on the shot clock.
+fgaFreqThreesS12,FGA%,FGA% (10-20s) 3s,FGA% (10-20s) % 3s,FGA% (10-20s) % of all 3s,pos,pct,Percentage of all 3s that were taken with 10 - 20 seconds remaining on the shot clock.
+fgaFreqThreesS23,FGA%,FGA% (20-30s) 3s,FGA% (20-30s) % 3s,FGA% (20-30s) % of all 3s,pos,pct,Percentage of all 3s that were taken with 20 - 30 seconds remaining on the shot clock.
+fgaFreqTwosS01,FGA%,FGA% (0-10s) 2s,FGA% (0-10s) % 2s,FGA% (0-10s) % of all 2s,pos,pct,Percentage of all 2s that were taken with 0 - 10 seconds remaining on the shot clock.
+fgaFreqTwosS12,FGA%,FGA% (10-20s) 2s,FGA% (10-20s) % 2s,FGA% (10-20s) % of all 2s,pos,pct,Percentage of all 2s that were taken with 10 - 20 seconds remaining on the shot clock.
+fgaFreqTwosS23,FGA%,FGA% (20-30s) 2s,FGA% (20-30s) % 2s,FGA% (20-30s) % of all 2s,pos,pct,Percentage of all 2s that were taken with 20 - 30 seconds remaining on the shot clock.
+fgaP100,FGA/100,FGA/100,FGAs / 100 Poss,Field Goal Attempts / 100 Poss,pos,num,An estimate of the number of field goal attempts per 100 possessions played.
+fgaP40,FGA/40,FGA/40,FGAs / 40 Mins,Field Goal Attempts / 40 Mins,pos,num,The number of field goal attempts per 40 minutes played.
+fgaPg,FGA/G,FGA/G,FGAs / Game,Field Goal Attempts / Game,pos,num,The number of field goal attempts per game.
+fgaS01,FGA,FGA (0-10s),FGAs (0-10 on Shot Clock),FGAs (0-10 on Shot Clock),pos,int,The total number of field goal attempts taken with 0 - 10 seconds remaining on the shot clock.
+fgaS12,FGA,FGA (10-20s),FGAs (10-20 on Shot Clock),FGAs (10-20 on Shot Clock),pos,int,The total number of field goal attempts taken with 10 - 20 seconds remaining on the shot clock.
+fgaS23,FGA,FGA (20-30s),FGAs (20-30 on Shot Clock),FGAs (20-30 on Shot Clock),pos,int,The total number of field goal attempts taken with 20 - 30 seconds remaining on the shot clock.
+fgaTm,,,,,,,
+fgm,FGM,FGM,FGs Made,Field Goals Made,pos,int,The total number of field goals made.
+fgm2,2PM,2PM,2-Pointers Made,2-Point Field Goals Made,pos,int,The total number of 2-point field goals made.
+fgm2A,a2PM,a2PM,Assisted 2PM,Assisted 2-Point Field Goals,pos,int,The total number of assisted 2-point field goals made by the player or team.
+fgm2AP100,a2PM/100,a2PM/100,Assisted 2PM / 100 Poss,Assisted 2-Point Field Goals / 100 Poss,pos,num,"The number of assisted 2-point field goals made by the player or team, per 100 possessions played."
+fgm2AP40,a2PM/40,a2PM/40,Assisted 2PM / 40 Mins,Assisted 2-Point Field Goals / 40 Mins,pos,num,"The number of assisted 2-point field goals made by the player or team, per 40 minutes played."
+fgm2APg,a2PM/G,a2PM/G,Assisted 2PM / Game,Assisted 2-Point Field Goals / Game,pos,num,"The number of assisted 2-point field goals made by the player or team, per game."
+fgm2Agst,,,,,,,
+fgm2AstdPct,ASTD%,FGM2 ASTD%,2P Assisted Pct,2P Assisted Pct,pos,pct,The percentage of 2P shots made that were assisted.
+fgm2S01,,,,,,,
+fgm2S12,,,,,,,
+fgm2S23,,,,,,,
+fgm2U,u2PM,2PMu,Unassisted 2PM,Unassisted 2-Point Field Goals,pos,int,The total number of unassisted 2-point field goals made by the player or team.
+fgm2UP100,u2PM/100,u2PM/100,Unassisted 2PM / 100 Poss,Unassisted 2-Point Field Goals / 100 Poss,pos,num,"The number of unassisted 2-point field goals made by the player or team, per 100 possessions played."
+fgm2UP40,u2PM/40,u2PM/40,Unassisted 2PM / 40 Mins,Unassisted 2-Point Field Goals / 40 Mins,pos,num,"The number of unassisted 2-point field goals made by the player or team, per 40 minutes played."
+fgm2UPg,u2PM/G,u2PM/G,Unassisted 2PM / Game,Unassisted 2-Point Field Goals / Game,pos,num,"The number of unassisted 2-point field goals made by the player or team, per game."
+fgm3,3PM,3PM,3-Pointers Made,3-Point Field Goals Made,pos,int,The total number of 3-point field goals made.
+fgm3A,a3PM,a3PM,Assisted 3PM,Assisted 3-Point Field Goals,pos,int,The total number of assisted 3-point field goals made by the player or team.
+fgm3AP100,a3PM/100,a3PM/100,Assisted 3PM / 100 Poss,Assisted 3-Point Field Goals / 100 Poss,pos,num,"The number of assisted 3-point field goals made by the player or team, per 100 possessions played."
+fgm3AP40,a3PM/40,a3PM/40,Assisted 3PM / 40 Mins,Assisted 3-Point Field Goals / 40 Mins,pos,num,"The number of assisted 3-point field goals made by the player or team, per 40 minutes played."
+fgm3APg,a3PM/G,a3PM/G,Assisted 3PM / Game,Assisted 3-Point Field Goals / Game,pos,num,"The number of assisted 3-point field goals made by the player or team, per game."
+fgm3Agst,,,,,,,
+fgm3AstdPct,ASTD%,FGM3 ASTD%,3P Assisted Pct,3P Assisted Pct,pos,pct,The percentage of 3P shots made that were assisted.
+fgm3S01,,,,,,,
+fgm3S12,,,,,,,
+fgm3S23,,,,,,,
+fgm3U,u3PM,u3PM,Unassisted 3PM,Unassisted 3-Point Field Goals,pos,int,The total number of unassisted 3-point field goals made by the player or team.
+fgm3UP100,u3PM/100,u3PM/100,Unassisted 3PM / 100 Poss,Unassisted 3-Point Field Goals / 100 Poss,pos,num,"The number of unassisted 3-point field goals made by the player or team, per 100 possessions played."
+fgm3UP40,u3PM/40,u3PM/40,Unassisted 3PM / 40 Mins,Unassisted 3-Point Field Goals / 40 Mins,pos,num,"The number of unassisted 3-point field goals made by the player or team, per 40 minutes played."
+fgm3UPg,u3PM/G,u3PM/G,Unassisted 3PM / Game,Unassisted 3-Point Field Goals / Game,pos,num,"The number of unassisted 3-point field goals made by the player or team, per game."
+fgmA,aFGM,aFGM,Assisted FGM,Assisted Field Goals Made,pos,int,The total number of assisted field goals made by the player or team.
+fgmAgst,,,,,,,
+fgmAstdPct,,,,,,,
+fgmS01,FGM,FGM (0-10s),FGMs (0-10 on Shot Clock),FGMs (0-10 on Shot Clock),pos,int,"The total number of field goals made, taken with 0 - 10 seconds remaining on the shot clock."
+fgmS12,FGM,FGM (10-20s),FGMs (10-20 on Shot Clock),FGMs (10-20 on Shot Clock),pos,int,"The total number of field goals made, taken with 10 - 20 seconds remaining on the shot clock."
+fgmS23,FGM,FGM (20-30s),FGMs (20-30 on Shot Clock),FGMs (20-30 on Shot Clock),pos,int,"The total number of field goals made, taken with 20 - 30 seconds remaining on the shot clock."
+fgmTm,,,,,,,
+fgmU,uFGM,uFGM,Unassisted FGM,Unassisted Field Goals Made,pos,int,The total number of unassisted field goals made by the player or team.
+flp2FgPct,FG%,FLP2 FG%,Far Left Paint 2s FG%,Far Left Paint 2s FG%,pos,pct,Field goal percentage on far left paint 2-pointers.
+flp2Fga,FGA,FLP2 FGA,Far Left Paint 2s FGA,Far Left Paint 2s FGA,pos,int,Field goal attempts on far left paint 2-pointers.
+flp2FgaFreq,FGA%,FLP2 FGA%,Far Left Paint 2s FGA%,Far Left Paint 2s FGA%,pos,pct,Percentage of shots taken as far left paint 2-pointers.
+flp2FgaP100,FGA/100,FLP2 FGA/100,Far Left Paint 2s FGA / 100 Poss,Far Left Paint 2s FGA / 100 Poss,pos,num,Field goal attempts on far left paint 2-pointers per 100 possessions played.
+flp2FgaP40,FGA/40,FLP2 FGA/40,Far Left Paint 2s FGA / 40 Mins,Far Left Paint 2s FGA / 40 Mins,pos,num,Field goal attempts on far left paint 2-pointers per 40 minutes played.
+flp2FgaPg,FGA/G,FLP2 FGA/G,Far Left Paint 2s FGA / Game,Far Left Paint 2s FGA / Game,pos,num,Field goal attempts on far left paint 2-pointers per game.
+flp2Fgm,FGM,FLP2 FGM,Far Left Paint 2s FGM,Far Left Paint 2s FGM,pos,int,Field goals made on far left paint 2-pointers.
+frp2FgPct,FG%,FRP2 FG%,Far Right Paint 2s FG%,Far Right Paint 2s FG%,pos,pct,Field goal percentage on far right paint 2-pointers.
+frp2Fga,FGA,FRP2 FGA,Far Right Paint 2s FGA,Far Right Paint 2s FGA,pos,int,Field goal attempts on far right paint 2-pointers.
+frp2FgaFreq,FGA%,FRP2 FGA%,Far Right Paint 2s FGA%,Far Right Paint 2s FGA%,pos,pct,Percentage of shots taken as far right paint 2-pointers.
+frp2FgaP100,FGA/100,FRP2 FGA/100,Far Right Paint 2s FGA / 100 Poss,Far Right Paint 2s FGA / 100 Poss,pos,num,Field goal attempts on far right paint 2-pointers per 100 possessions played.
+frp2FgaP40,FGA/40,FRP2 FGA/40,Far Right Paint 2s FGA / 40 Mins,Far Right Paint 2s FGA / 40 Mins,pos,num,Field goal attempts on far right paint 2-pointers per 40 minutes played.
+frp2FgaPg,FGA/G,FRP2 FGA/G,Far Right Paint 2s FGA / Game,Far Right Paint 2s FGA / Game,pos,num,Field goal attempts on far right paint 2-pointers per game.
+frp2Fgm,FGM,FRP2 FGM,Far Right Paint 2s FGM,Far Right Paint 2s FGM,pos,int,Field goals made on far right paint 2-pointers.
+ft1Pct,FT1%,FT1%,FT% on 1st FT,FT% on First Free Throw,pos,pct,Free throw percentage on the first free throw attempt.
+ft2Pct,FT2%,FT2%,FT% on 2nd FT,FT% on Second Free Throw,pos,pct,Free throw percentage on the second free throw attempt.
+ft3Pct,FT3%,FT3%,FT% on 3rd FT,FT% on Third Free Throw,pos,pct,Free throw percentage on the third free throw attempt.
+ftPct,FT%,FT%,Free Throw Pct,Free Throw Percentage,pos,pct,Percentage of the player or team's free throw attempts that were made.
+ftRatio,,,,,,,
+fta,FTA,FTA,FT Attempts,Free Throw Attempts,pos,int,The total number of free throw attempts.
+fta1,FTA1,FTA1,FT1 Attempts,First Free Throw Attempts,pos,int,The total number of first free throw attempts.
+fta2,FTA2,FTA2,FT2 Attempts,Second Free Throw Attempts,pos,int,The total number of second free throw attempts.
+fta3,FTA3,FTA3,FT3 Attempts,Third Free Throw Attempts,pos,int,The total number of third free throw attempts.
+ftaAgst,,,,,,,
+ftaP100,FTA/100,FTA/100,FTAs / 100 Poss,Free Throw Attempts / 100 Poss,pos,num,An estimate of the number of free throw attempts per 100 possessions played.
+ftaP40,FTA/40,FTA/40,FTAs / 40 Mins,Free Throw Attempts / 40 Mins,pos,num,The number of free throw attempts per 40 minutes played.
+ftaPg,FTA/G,FTA/G,FTAs / Game,Free Throw Attempts / Game,pos,num,The number of free throw attempts per game.
+ftaRate,FTA Rate,FTA Rate,FT Attempt Rate,Free Throw Attempt Rate,pos,pct,"Team: A team's free throws attempted as a percentage of their field goal attempts.,  Player: A player's free throw attempts as a percentage of their field goal attempts."
+ftaRateAdj,FTA Rate (Adj*),FTA Rate (Adj*),FT Attempt Rate (Adj*),Adjusted Free Throw Attempt Rate,pos,pct,
+ftaRateAdjGap,--->,FTA Rate Adj,Adjustment to FTA Rate,Adjustment to FTA Rate,pos,pct,
+ftaTm,,,,,,,
+ftm,FTM,FTM,FTs Made,Free Throws Made,pos,int,The total number of free throws made.
+ftm1,FTM1,FTM1,FT1s Made,First Free Throws Made,pos,int,The total number of first free throws made.
+ftm2,FTM2,FTM2,FT2s Made,Second Free Throws Made,pos,int,The total number of second free throw attempts made.
+ftm3,FTM3,FTM3,FT3s Made,Third Free Throws Made,pos,int,The total number of third free throw attempts made.
+ftmAgst,,,,,,,
+ftmRate,FTM Rate,FTM Rate,FT Made Rate,Free Throw Made Rate,pos,pct,A player or team's free throws made as a percentage of their field goal attempts.
+gameUpdated,,,,,,,
+goodTakeRate,gTk%,gTk%,Good Take Rate,Good Take Rate,pos,pct,
+gp,GP,GP,Games Played,Games Played,pos,int,The number of games played by the player or team.
+gpPbp,GP*,GP*,Games Played (PBP),Games Played (PBP),pos,int,"Team: The number of games played by the team in games where play-by-play data was tracked and collected by the NCAA.,  Player: The number of games played the player in games where play-by-play data was tracked and collected by the NCAA."
+gs,GS,GS,Games Started,Games Started,pos,int,
+gsPbp,GS*,GS*,Games Started (PBP),Games Started (PBP),pos,int,
+heave3FgPct,FG%,H3 FG%,Heaves 3s FG%,Heaves 3s FG%,pos,pct,Field goal percentage on heaves.
+heave3Fga,FGA,H3 FGA,Heaves 3s FGA,Heaves 3s FGA,pos,int,Field goal attempts on heaves.
+heave3FgaFreq,FGA%,H3 FGA%,Heaves 3s FGA%,Heaves 3s FGA%,pos,pct,Percentage of shots taken as heaves.
+heave3FgaP100,FGA/100,H3 FGA/100,Heaves 3s FGA / 100 Poss,Heaves 3s FGA / 100 Poss,pos,num,Field goal attempts on heaves per 100 possessions played.
+heave3FgaP40,FGA/40,H3 FGA/40,Heaves 3s FGA / 40 Mins,Heaves 3s FGA / 40 Mins,pos,num,Field goal attempts on heaves per 40 minutes played.
+heave3FgaPg,FGA/G,H3 FGA/G,Heaves 3s FGA / Game,Heaves 3s FGA / Game,pos,num,Field goal attempts on heaves per game.
+heave3Fgm,FGM,H3 FGM,Heaves 3s FGM,Heaves 3s FGM,pos,int,Field goals made on heaves.
+heightRank,RK,,,,,,
+heightRankYr,RK,POS RK,Position Rank,Position Rank on Team,pos,int,Position Rank on Team
+hkmPct,HKM%,HKM%,Hakeem Pct,Hakeem Percentage,pos,pct,The sum of a player or team's block percentage and steal percentage.
+inPortal,,,,,,,
+layupDunks,LU+Dunk,LU+Dunk,Layups + Dunks,Layups and Dunks,pos,int,The combined number of layups made and dunks made.
+lb2FgPct,FG%,LB2 FG%,Left Baseline 2s FG%,Left Baseline 2s FG%,pos,pct,Field goal percentage on left baseline 2-pointers.
+lb2Fga,FGA,LB2 FGA,Left Baseline 2s FGA,Left Baseline 2s FGA,pos,int,Field goal attempts on left baseline 2-pointers.
+lb2FgaFreq,FGA%,LB2 FGA%,Left Baseline 2s FGA%,Left Baseline 2s FGA%,pos,pct,Percentage of shots taken as left baseline 2-pointers.
+lb2FgaP100,FGA/100,LB2 FGA/100,Left Baseline 2s FGA / 100 Poss,Left Baseline 2s FGA / 100 Poss,pos,num,Field goal attempts on left baseline 2-pointers per 100 possessions played.
+lb2FgaP40,FGA/40,LB2 FGA/40,Left Baseline 2s FGA / 40 Mins,Left Baseline 2s FGA / 40 Mins,pos,num,Field goal attempts on left baseline 2-pointers per 40 minutes played.
+lb2FgaPg,FGA/G,LB2 FGA/G,Left Baseline 2s FGA / Game,Left Baseline 2s FGA / Game,pos,num,Field goal attempts on left baseline 2-pointers per game.
+lb2Fgm,FGM,LB2 FGM,Left Baseline 2s FGM,Left Baseline 2s FGM,pos,int,Field goals made on left baseline 2-pointers.
+lc3FgPct,FG%,LC3 FG%,Left Corner 3s FG%,Left Corner 3s FG%,pos,pct,Field goal percentage on left corner 3-pointers.
+lc3Fga,FGA,LC3 FGA,Left Corner 3s FGA,Left Corner 3s FGA,pos,int,Field goal attempts on left corner 3-pointers.
+lc3FgaFreq,FGA%,LC3 FGA%,Left Corner 3s FGA%,Left Corner 3s FGA%,pos,pct,Percentage of shots taken as left corner 3-pointers.
+lc3FgaP100,FGA/100,LC3 FGA/100,Left Corner 3s FGA / 100 Poss,Left Corner 3s FGA / 100 Poss,pos,num,Field goal attempts on left corner 3-pointers per 100 possessions played.
+lc3FgaP40,FGA/40,LC3 FGA/40,Left Corner 3s FGA / 40 Mins,Left Corner 3s FGA / 40 Mins,pos,num,Field goal attempts on left corner 3-pointers per 40 minutes played.
+lc3FgaPg,FGA/G,LC3 FGA/G,Left Corner 3s FGA / Game,Left Corner 3s FGA / Game,pos,num,Field goal attempts on left corner 3-pointers per game.
+lc3Fgm,FGM,LC3 FGM,Left Corner 3s FGM,Left Corner 3s FGM,pos,int,Field goals made on left corner 3-pointers.
+le2FgPct,FG%,LE2 FG%,Left Elbow 2s FG%,Left Elbow 2s FG%,pos,pct,Field goal percentage on left elbow 2-pointers.
+le2Fga,FGA,LE2 FGA,Left Elbow 2s FGA,Left Elbow 2s FGA,pos,int,Field goal attempts on left elbow 2-pointers.
+le2FgaFreq,FGA%,LE2 FGA%,Left Elbow 2s FGA%,Left Elbow 2s FGA%,pos,pct,Percentage of shots taken as left elbow 2-pointers.
+le2FgaP100,FGA/100,LE2 FGA/100,Left Elbow 2s FGA / 100 Poss,Left Elbow 2s FGA / 100 Poss,pos,num,Field goal attempts on left elbow 2-pointers per 100 possessions played.
+le2FgaP40,FGA/40,LE2 FGA/40,Left Elbow 2s FGA / 40 Mins,Left Elbow 2s FGA / 40 Mins,pos,num,Field goal attempts on left elbow 2-pointers per 40 minutes played.
+le2FgaPg,FGA/G,LE2 FGA/G,Left Elbow 2s FGA / Game,Left Elbow 2s FGA / Game,pos,num,Field goal attempts on left elbow 2-pointers per game.
+le2Fgm,FGM,LE2 FGM,Left Elbow 2s FGM,Left Elbow 2s FGM,pos,int,Field goals made on left elbow 2-pointers.
+lng2FgPct,FG%,LNG2 FG%,Long Distance 2s FG%,Long Distance 2s FG%,pos,pct,Field goal percentage on 15+ foot 2-pointers.
+lng2Fga,FGA,LNG2 FGA,Long Distance 2s FGA,Long Distance 2s FGA,pos,int,Field goal attempts on 15+ foot 2-pointers.
+lng2FgaFreq,FGA%,LNG2 FGA%,Long Distance 2s FGA%,Long Distance 2s FGA%,pos,pct,Percentage of shots taken as 15+ foot 2-pointers.
+lng2FgaP100,FGA/100,LNG2 FGA/100,Long Distance 2s FGA / 100 Poss,Long Distance 2s FGA / 100 Poss,pos,num,Field goal attempts on 15+ foot 2-pointers per 100 possessions played.
+lng2FgaP40,FGA/40,LNG2 FGA/40,Long Distance 2s FGA / 40 Mins,Long Distance 2s FGA / 40 Mins,pos,num,Field goal attempts on 15+ foot 2-pointers per 40 minutes played.
+lng2FgaPg,FGA/G,LNG2 FGA/G,Long Distance 2s FGA / Game,Long Distance 2s FGA / Game,pos,num,Field goal attempts on 15+ foot 2-pointers per game.
+lng2Fgm,FGM,LNG2 FGM,Long Distance 2s FGM,Long Distance 2s FGM,pos,int,Field goals made on 15+ foot 2-pointers.
+lng3FgPct,FG%,LNG3 FG%,Long Distance 3s FG%,Long Distance 3s FG%,pos,pct,Field goal percentage on 25+ foot 3-pointers.
+lng3Fga,FGA,LNG3 FGA,Long Distance 3s FGA,Long Distance 3s FGA,pos,int,Field goal attempts on 25+ foot 3-pointers.
+lng3FgaFreq,FGA%,LNG3 FGA%,Long Distance 3s FGA%,Long Distance 3s FGA%,pos,pct,Percentage of shots taken as 25+ foot 3-pointers.
+lng3FgaP100,FGA/100,LNG3 FGA/100,Long Distance 3s FGA / 100 Poss,Long Distance 3s FGA / 100 Poss,pos,num,Field goal attempts on 25+ foot 3-pointers per 100 possessions played.
+lng3FgaP40,FGA/40,LNG3 FGA/40,Long Distance 3s FGA / 40 Mins,Long Distance 3s FGA / 40 Mins,pos,num,Field goal attempts on 25+ foot 3-pointers per 40 minutes played.
+lng3FgaPg,FGA/G,LNG3 FGA/G,Long Distance 3s FGA / Game,Long Distance 3s FGA / Game,pos,num,Field goal attempts on 25+ foot 3-pointers per game.
+lng3Fgm,FGM,LNG3 FGM,Long Distance 3s FGM,Long Distance 3s FGM,pos,int,Field goals made on 25+ foot 3-pointers.
+lw3FgPct,FG%,LW3 FG%,Left Wing 3s FG%,Left Wing 3s FG%,pos,pct,Field goal percentage on left wing 3-pointers.
+lw3Fga,FGA,LW3 FGA,Left Wing 3s FGA,Left Wing 3s FGA,pos,int,Field goal attempts on left wing 3-pointers.
+lw3FgaFreq,FGA%,LW3 FGA%,Left Wing 3s FGA%,Left Wing 3s FGA%,pos,pct,Percentage of shots taken as left wing 3-pointers.
+lw3FgaP100,FGA/100,LW3 FGA/100,Left Wing 3s FGA / 100 Poss,Left Wing 3s FGA / 100 Poss,pos,num,Field goal attempts on left wing 3-pointers per 100 possessions played.
+lw3FgaP40,FGA/40,LW3 FGA/40,Left Wing 3s FGA / 40 Mins,Left Wing 3s FGA / 40 Mins,pos,num,Field goal attempts on left wing 3-pointers per 40 minutes played.
+lw3FgaPg,FGA/G,LW3 FGA/G,Left Wing 3s FGA / Game,Left Wing 3s FGA / Game,pos,num,Field goal attempts on left wing 3-pointers per game.
+lw3Fgm,FGM,LW3 FGM,Left Wing 3s FGM,Left Wing 3s FGM,pos,int,Field goals made on left wing 3-pointers.
+med2FgPct,FG%,MED2 FG%,Medium Distance 2s FG%,Medium Distance 2s FG%,pos,pct,Field goal percentage on 10-15 foot 2-pointers.
+med2Fga,FGA,MED2 FGA,Medium Distance 2s FGA,Medium Distance 2s FGA,pos,int,Field goal attempts on 10-15 foot 2-pointers.
+med2FgaFreq,FGA%,MED2 FGA%,Medium Distance 2s FGA%,Medium Distance 2s FGA%,pos,pct,Percentage of shots taken as 10-15 foot 2-pointers.
+med2FgaP100,FGA/100,MED2 FGA/100,Medium Distance 2s FGA / 100 Poss,Medium Distance 2s FGA / 100 Poss,pos,num,Field goal attempts on 10-15 foot 2-pointers per 100 possessions played.
+med2FgaP40,FGA/40,MED2 FGA/40,Medium Distance 2s FGA / 40 Mins,Medium Distance 2s FGA / 40 Mins,pos,num,Field goal attempts on 10-15 foot 2-pointers per 40 minutes played.
+med2FgaPg,FGA/G,MED2 FGA/G,Medium Distance 2s FGA / Game,Medium Distance 2s FGA / Game,pos,num,Field goal attempts on 10-15 foot 2-pointers per game.
+med2Fgm,FGM,MED2 FGM,Medium Distance 2s FGM,Medium Distance 2s FGM,pos,int,Field goals made on 10-15 foot 2-pointers.
+mid2Ast,AST,MID2 AST,Midrange Assists,Midrange Assists,pos,int,The total number of assists where the shooter scored from the midrange.
+mid2AstP100,AST/100,MID2 AST/100,Midrange Assists / 100 Poss,Midrange Assists / 100 Poss,pos,num,The total number of assists per 100 possessions where the shooter scored from the midrange.
+mid2AstP40,AST/40,MID2 AST/40,Midrange Assists / 40 Mins,Midrange Assists / 40 Mins,pos,num,The total number of assists per 40 minutes where the shooter scored from the midrange.
+mid2AstPg,AST/G,MID2 AST/G,Midrange Assists / Game,Midrange Assists / Game,pos,num,The total number of assists per game where the shooter scored from the midrange.
+mid2AstdPct,ASTD%,MID2 ASTD%,Midrange Assisted Pct,Midrange Assisted Pct,pos,pct,The percentage of shots made from the midrange that were assisted.
+mid2Drb,DRB,MID2 DRB,Midrange Def Rebounds,Midrange Defensive Rebounds,pos,int,The total number of defensive rebounds grabbed on opponent's missed midrange 2s.
+mid2DrbChnc,CHNC,MID2 DRB CHNC,Midrange Def Rebound Chances,Midrange Defensive Rebound Chances,pos,int,The total number of defensive rebounds chances (defensive rebounds grabbed plus opponent offensive rebounds) on opponent's missed midrange 2s.
+mid2DrbPct,DRB%,MID2 DRB%,Midrange Def Rebound Pct,Midrange Defensive Rebounding Percentage,pos,pct,Percentage of the opponent's missed midrange 2s that were defensive rebounded by the team.
+mid2FgPct,FG%,MID2 FG%,Mid 2s FG%,Midrange 2s FG%,pos,pct,Field goal percentage on midrange 2s.
+mid2FgPctS01,FG%,MID2 FG% (0-10s),Mid 2s FG% (0-10s on Shot Clock),Midrange 2s FG% with 0-10 Secs on Shot Clock,pos,pct,Field goal percentage on midrange 2s taken with 0 - 10 seconds remaining on the shot clock.
+mid2FgPctS12,FG%,MID2 FG% (10-20s),Mid 2s FG% (10-20s on Shot Clock),Midrange 2s FG% with 10-20 Secs on Shot Clock,pos,pct,Field goal percentage on midrange 2s taken with 10 - 20 seconds remaining on the shot clock.
+mid2FgPctS23,FG%,MID2 FG% (20-30s),Mid 2s FG% (20-30s on Shot Clock),Midrange 2s FG% with 20-30 Secs on Shot Clock,pos,pct,Field goal percentage on midrange 2s taken with 20 - 30 seconds remaining on the shot clock.
+mid2Fga,FGA,MID2 FGA,Mid 2s FGA,Midrange 2s FGA,pos,int,Field goal attempts on midrange 2s.
+mid2FgaFreq,FGA%,MID2 FGA%,Mid 2s FGA%,Midrange 2s FGA%,pos,pct,Percentage of shots taken as midrange 2s.
+mid2FgaFreqAllS01,FGA%,MID2 FGA% (0-10s) A,Mid 2s FGA% (0-10s) % All,Midrange 2s FGA% (0-10s) % of all shots,pos,pct,Percentage of all shots taken that were midrange 2s with 0 - 10 seconds remaining on the shot clock.
+mid2FgaFreqAllS12,FGA%,MID2 FGA% (10-20s) A,Mid 2s FGA% (10-20s) % All,Midrange 2s FGA% (10-20s) % of all shots,pos,pct,Percentage of all shots taken that were midrange 2s with 10 - 20 seconds remaining on the shot clock.
+mid2FgaFreqAllS23,FGA%,MID2 FGA% (20-30s) A,Mid 2s FGA% (20-30s) % All,Midrange 2s FGA% (20-30s) % of all shots,pos,pct,Percentage of all shots taken that were midrange 2s with 20 - 30 seconds remaining on the shot clock.
+mid2FgaFreqClockS01,FGA%,MID2 FGA% (0-10s) C,Mid 2s FGA% (0-10s) % Clock,Midrange 2s FGA% (0-10s) % of 0-10s shots,pos,pct,Percentage of all shots taken with 0 - 10 seconds remaining on the shot clock that were midrange 2s.
+mid2FgaFreqClockS12,FGA%,MID2 FGA% (10-20s) C,Mid 2s FGA% (10-20s) % Clock,Midrange 2s FGA% (10-20s) % of 10-20s shots,pos,pct,Percentage of all shots taken with 10 - 20 seconds remaining on the shot clock that were midrange 2s.
+mid2FgaFreqClockS23,FGA%,MID2 FGA% (20-30s) C,Mid 2s FGA% (20-30s) % Clock,Midrange 2s FGA% (20-30s) % of 20-30s shots,pos,pct,Percentage of all shots taken with 20 - 30 seconds remaining on the shot clock that were midrange 2s.
+mid2FgaFreqZoneS01,FGA%,MID2 FGA% (0-10s) Z,Mid 2s FGA% (0-10s) % Mid 2s,Midrange 2s FGA% (0-10s) % of Mid 2s,pos,pct,Percentage of all midrange 2s that were taken with 0 - 10 seconds remaining on the shot clock.
+mid2FgaFreqZoneS12,FGA%,MID2 FGA% (10-20s) Z,Mid 2s FGA% (10-20s) % Mid 2s,Midrange 2s FGA% (10-20s) % of Mid 2s,pos,pct,Percentage of all midrange 2s that were taken with 10 - 20 seconds remaining on the shot clock.
+mid2FgaFreqZoneS23,FGA%,MID2 FGA% (20-30s) Z,Mid 2s FGA% (20-30s) % Mid 2s,Midrange 2s FGA% (20-30s) % of Mid 2s,pos,pct,Percentage of all midrange 2s that were taken with 20 - 30 seconds remaining on the shot clock.
+mid2FgaP100,FGA/100,MID2 FGA/100,Mid 2s FGA / 100,Midrange 2s FGA / 100 Poss,pos,num,Field goal attempts on midrange 2s per 100 possessions played.
+mid2FgaP40,FGA/40,MID2 FGA/40,Mid 2s FGA / 40,Midrange 2s FGA / 40 Mins,pos,num,Field goal attempts on midrange 2s per 40 minutes played.
+mid2FgaPg,FGA/G,MID2 FGA/G,Mid 2s FGA / Game,Midrange 2s FGA / Game,pos,num,Field goal attempts on midrange 2s per game.
+mid2FgaS01,FGA,MID2 FGA (0-10s),Mid 2s FGA (0-10s),Midrange 2s FGAs with 0-10 Secs on Shot Clock,pos,int,The total number of field goal attempts on midrange 2s taken with 0 - 10 seconds remaining on the shot clock.
+mid2FgaS12,FGA,MID2 FGA (10-20s),Mid 2s FGA (10-20s),Midrange 2s FGAs with 10-20 Secs on Shot Clock,pos,int,The total number of field goal attempts on midrange 2s taken with 10 - 20 seconds remaining on the shot clock.
+mid2FgaS23,FGA,MID2 FGA (20-30s),Mid 2s FGA (20-30s),Midrange 2s FGAs with 20-30 Secs on Shot Clock,pos,int,The total number of field goal attempts on midrange 2s taken with 20 - 30 seconds remaining on the shot clock.
+mid2Fgm,FGM,MID2 FGM,Mid 2s FGM,Midrange 2s FGM,pos,int,Field goals made on midrange 2s.
+mid2FgmA,aFGM,MID2 aFGM,Assisted Mid 2s,Assisted Midrange 2s,pos,int,The total number of assisted midrange 2s made by the player or team.
+mid2FgmAP100,aFGM/100,MID2 aFGM/100,Assisted Mid 2s / 100 Poss,Assisted Midrange 2s / 100 Poss,pos,num,"The number of assisted midrange 2s made by the player or team, per 100 possessions played."
+mid2FgmAP40,aFGM/40,MID2 aFGM/40,Assisted Mid 2s / 40 Mins,Assisted Midrange 2s / 40 Mins,pos,num,"The number of assisted midrange 2s made by the player or team, per 40 minutes played."
+mid2FgmAPg,aFGM/G,MID2 aFGM/G,Assisted Mid 2s / Game,Assisted Midrange 2s / Game,pos,num,"The number of assisted midrange 2s made by the player or team, per game."
+mid2FgmS01,FGM,MID2 FGM (0-10s),Mid 2s FGM (0-10s),Midrange 2s FGMs with 0-10 Secs on Shot Clock,pos,int,The total number of field goals made on midrange 2s taken with 0 - 10 seconds remaining on the shot clock.
+mid2FgmS12,FGM,MID2 FGM (10-20s),Mid 2s FGM (10-20s),Midrange 2s FGMs with 10-20 Secs on Shot Clock,pos,int,The total number of field goals made on midrange 2s taken with 10 - 20 seconds remaining on the shot clock.
+mid2FgmS23,FGM,MID2 FGM (20-30s),Mid 2s FGM (20-30s),Midrange 2s FGMs with 20-30 Secs on Shot Clock,pos,int,The total number of field goals made on midrange 2s taken with 20 - 30 seconds remaining on the shot clock.
+mid2FgmU,uFGM,MID2 uFGM,,,,,
+mid2Orb,ORB,MID2 ORB,Midrange 2s Off Rebounds,Midrange 2s Offensive Rebounds,pos,int,The total number of offensive rebounds grabbed on the team's missed midrange 2s.
+mid2OrbChnc,CHNC,MID2 ORB CHNC,Midrange 2s Off Rebound Chances,Midrange 2s Offensive Rebound Chances,pos,int,The total number of offensive rebounds chances (offensive rebounds grabbed plus opponent defensive rebounds) on the team's missed midrange 2s.
+mid2OrbPct,ORB%,MID2 ORB%,Midrange 2s Off Rebound Pct,Midrange 2s Offensive Rebounding Percentage,pos,pct,Percentage of the team's missed midrange 2s that were offensive rebounded by the team.
+mid2Reb,REB,MID2 REB,Midrange 2s Rebounds,Midrange 2s Rebounds,pos,int,The total number of rebounds grabbed on the team's and opponent's missed midrange 2s.
+mid2RebChnc,CHNC,MID2 REB CHNC,Midrange 2s Rebound Chances,Midrange 2s Rebound Chances,pos,int,The total number of rebounds chances (rebounds grabbed plus opponent rebounds) on the team's and opponent's missed midrange 2s.
+mid2RebPct,REB%,MID2 REB%,Midrange 2s Rebound Pct,Midrange 2s Rebounding Percentage,pos,pct,Percentage of the team's and opponent's missed midrange 2s that were rebounded by the team.
+mins,MP,MP,Minutes Played,Minutes Played,pos,int,The total number of minutes played by the player or team.
+minsCutoffPctile,,,,,,,
+minsOff,Off,Off,Minutes Off Court,Minutes Off Court,pos,int,The total number of team minutes played with the player off-court.
+minsOn,On,On,Minutes On Court,Minutes On Court,pos,int,The total number of team minutes played with the player on-court.
+minsP100,,,,,,,
+minsP40,,,,,,,
+minsPbp,MP*,MP*,Minutes Played (PBP),Minutes Played (PBP),pos,int,"Team: The total number of minutes played by the team in games where play-by-play data was tracked and collected by the NCAA.,  Player: The totol number of minutes played by the player in games where play-by-play data was tracked and collected by the NCAA."
+minsPct,Pct,Pct,Minutes Played Pct,Percent of Team Minutes Played,pos,pct,The percentage of team minutes played with the player on-court.
+minsPg,MPG,MPG,Minutes / Game,Minutes / Game,pos,num,The number of minutes played per game by the player or team.
+netPts,,,,,,,
+netRankAgst,,,,,,,
+netRtg,Net Rtg,Net Rtg,Net Rating,Net Rating,pos,num,
+netRtgAdj,Net Rtg (Adj*),Net Rtg (Adj*),Net Rating (Adj*),Net Rating (Adj for opponent),pos,num,
+netRtgAdjGap,--->,Net Rtg Adj,Adjustment to Net Rtg,Adjustment to Net Rating,pos,num,
+netppp,PPP,NETPPP,Net PPP,Net PPP,pos,num2,
+nextCompetitionId,,,,,,,
+nextTeamId,,,,,,,
+oFirstChnc,,,,,,,
+oPbkChnc,,,,,,,
+oPoss,,,,,,,
+oSecsFirstChnc,,,,,,,
+oSecsPbkChnc,,,,,,,
+oSecsPerFirstChnc,S/CHNC,S/CHNC O,Avg Seconds / O Chance,Average Seconds / Offensive Chance,pos,num,
+oSecsPerPbkChnc,S/PUT,S/PUT O,Avg Seconds / O Putback,Average Seconds / Offensive Putback,pos,num,
+oSecsPerPoss,S/POSS,S/POSS O,Avg Seconds / O Poss,Average Seconds / Offensive Poss,pos,num,
+oSecsPoss,SECS,SECS POSS,,,,,
+opf,OPF,OPF,Offensive Personal Fouls,Offensive Personal Fouls,neg,int,The total number of offensive personal fouls committed.
+opfP100,OPF/100,OPF/100,OPFs / 100 Poss,Offensive Personal Fouls / 100 Poss,neg,num,An estimate of the number of offensive personal fouls committed per 100 possessions played.
+opfP40,OPF/40,OPF/40,OPFs / 40 Mins,Offensive Personal Fouls / 40 Mins,neg,num,The number of offensive personal fouls committed per 40 minutes played.
+opfPg,OPF/G,OPF/G,OPFs / Game,Offensive Personal Fouls / Game,neg,num,The number of offensive personal fouls committed per game.
+opfd,CHGD,CHGD,Charges Drawn,Charges Drawn,pos,int,The total number of charges drawn by the player or team.
+opfdP100,CHGD/100,CHGD/100,Charges Dr / 100 Poss,Charges Drawn / 100 Poss,pos,num,"The total number of charges drawn by the player or team, per 100 possessions played."
+opfdP40,CHGD/40,CHGD/40,Charges Dr / 40 Mins,Charges Drawn / 40 Mins,pos,num,"The total number of charges drawn by the player or team, per 40 minutes played."
+opfdPct,CHGD%,CHGD%,Charges Drawn Pct,Charges Drawn Percentage,pos,pct,The percentage of defensive possessions with a charge drawn by the player or team.
+opfdPg,CHGD/G,CHGD/G,Charges Dr / Game,Charges Drawn / Game,pos,num,"The total number of charges drawn by the player or team, per game."
+oppp,PPP,OPPP,Offensive PPP,Offensive PPP,pos,num2,
+orb,ORB,ORB,Offensive Rebounds,Offensive Rebounds,pos,int,The total number of offensive rebounds.
+orbAgst,,,,,,,
+orbChnc,CHNC,ORB CHNC,ORB Chances,ORB Chances,pos,int,
+orbFg,ORB,ORBFG,ORB off FGs,ORB off FGs,pos,int,Total number of offensive rebounds (offensive rebounds plus opponent defensive rebounds) off missed field goals.
+orbFgChnc,CHNC,ORBFG CHNC,ORB Chances off FGs,ORB Chances off FGs,pos,int,Total number of offensive rebound opportunities (offensive rebounds plus opponent defensive rebounds) off missed field goals.
+orbFgP100,ORB/100,ORBFG/100,ORB off FGs / 100 Poss,ORB off FGs / 100 Poss,pos,num,The number of offensive rebounds per 100 possessions (offensive rebounds plus opponent defensive rebounds) off missed field goals.
+orbFgP40,ORB/40,ORBFG/40,ORB off FGs / 40 Mins,ORB off FGs / 40 Mins,pos,num,The number of offensive rebounds per 40 minutes (offensive rebounds plus opponent defensive rebounds) off missed field goals.
+orbFgPct,ORB%,ORBFG%,ORB% off FGs,Offensive Rebound Percentage on missed FGs,pos,pct,The percentage of team's missed field goals a player grabbed while he was on the floor.
+orbFgPg,ORB/G,ORBFG/G,ORB off FGs / Game,ORB off FGs / Game,pos,num,The number of offensive rebounds per game (offensive rebounds plus opponent defensive rebounds) off missed field goals.
+orbFt,ORB,ORBFT,ORB off FTs,ORB off FTs,pos,int,Total number of offensive rebounds (offensive rebounds plus opponent defensive rebounds) off missed free throws.
+orbFtChnc,CHNC,ORBFT CHNC,ORB Chances off FTs,ORB Chances off FTs,pos,int,Total number of offensive rebound opportunities (offensive rebounds plus opponent defensive rebounds) off missed free throws.
+orbFtP100,ORB/100,ORBFT/100,ORB off FTs / 100 Poss,ORB off FTs / 100 Poss,pos,num,The number of offensive rebounds per 100 possessions (offensive rebounds plus opponent defensive rebounds) off missed free throws.
+orbFtP40,ORB/40,ORBFT/40,ORB off FTs / 40 Mins,ORB off FTs / 40 Mins,pos,num,The number of offensive rebounds per 40 minutes (offensive rebounds plus opponent defensive rebounds) off missed free throws.
+orbFtPct,ORB%,ORBFT%,ORB% off FTs,Offensive Rebound % on missed FTs,pos,pct,The percentage of team's missed free throws a player grabbed while he was on the floor.
+orbFtPg,ORB/G,ORBFT/G,ORB off FTs / Game,ORB off FTs / Game,pos,num,The number of offensive rebounds per game (offensive rebounds plus opponent defensive rebounds) off missed free throws.
+orbP100,ORB/100,ORB/100,ORebs / 100 Poss,Offensive Rebounds / 100 Poss,pos,num,An estimate of the number of offensive rebounds per 100 possessions played.
+orbP40,ORB/40,ORB/40,ORebs / 40 Mins,Offensive Rebounds / 40 Mins,pos,num,The number of offensive rebounds per 40 minutes played.
+orbPct,ORB%,ORB%,Off Rebound Pct,Offensive Rebound Percentage,pos,pct,"Team: Percentage of the team's missed shots that were offensive rebounded.,  Player: An estimate of the percentage of available offensive rebounds a player grabbed while he was on the floor."
+orbPctAdj,ORB% (Adj*),ORB% (Adj*),Off Rebound Pct (Adj*),Adjusted Offensive Rebound Percentage,pos,pct,
+orbPctAdjGap,--->,ORB% Adj,Adjustment to ORB%,Adjustment to ORB%,pos,pct,
+orbPg,ORB/G,ORB/G,ORebs / Game,Offensive Rebounds / Game,pos,num,The number of offensive rebounds per game.
+orbTm,,,,,,,
+ortg,ORtg,ORtg,Offensive Rating,Offensive Rating,pos,num,
+ortgAdj,ORtg (Adj*),ORtg (Adj*),Offensive Rating (Adj*),Adjusted Offensive Rating,pos,num,
+ortgAdjGap,--->,ORtg Adj,Adjustment to ORtg,Adjustment to ORtg,pos,num,
+pace,Pace,Pace,Pace,Pace,pos,num,
+paceAdj,Pace (Adj*),Pace (Adj*),Pace (Adj*),Adjusted Pace,pos,num,
+paceAdjGap,--->,Pace Adj,Adjustment to Pace,Adjustment to Pace,pos,num,
+paint2Ast,AST,PAINT2 AST,In Paint Assists,In The Paint 2s Assists,pos,int,The total number of assists where the shooter scored in the paint (but not at the rim).
+paint2AstP100,AST/100,PAINT2 AST/100,In Paint Assists / 100 Poss,In The Paint 2s Assists / 100 Poss,pos,num,The total number of assists per 100 possessions where the shooter scored in the paint (but not at the rim).
+paint2AstP40,AST/40,PAINT2 AST/40,In Paint Assists / 40 Mins,In The Paint 2s Assists / 40 Mins,pos,num,The total number of assists per 40 minutes where the shooter scored in the paint (but not at the rim).
+paint2AstPg,AST/G,PAINT2 AST/G,In Paint Assists / Game,In The Paint 2s Assists / Game,pos,num,The total number of assists per game where the shooter scored in the paint (but not at the rim).
+paint2AstdPct,ASTD%,PAINT2 ASTD%,In Paint Assisted Pct,In The Paint 2s Assisted Pct,pos,pct,The percentage of shots made in the paint (but not at the rim) that were assisted.
+paint2Drb,DRB,PAINT2 DRB,In Paint 2s Def Rebounds,In The Paint 2s Defensive Rebounds,pos,int,The total number of defensive rebounds grabbed on opponent's missed shots in the paint (but not at the rim).
+paint2DrbChnc,CHNC,PAINT2 DRB CHNC,In Paint 2s Def Rebound Chances,In The Paint 2s Defensive Rebound Chances,pos,int,The total number of defensive rebounds chances (defensive rebounds grabbed plus opponent offensive rebounds) on opponent's missed shots in the paint (but not at the rim).
+paint2DrbPct,DRB%,PAINT2 DRB%,In Paint 2s Def Rebound Pct,In The Paint 2s Defensive Rebounding Percentage,pos,pct,Percentage of the opponent's missed shots in the paint (but not at the rim) that were defensive rebounded by the team.
+paint2FgPct,FG%,PAINT2 FG%,Paint 2s FG%,In The Paint 2s FG%,pos,pct,Field goal percentage on shots taken in the paint (but not at the rim).
+paint2FgPctS01,FG%,PAINT2 FG% (0-10s),Paint 2s FG% (0-10s on Shot Clock),In The Paint 2s FG% with 0-10 Secs on Shot Clock,pos,pct,Field goal percentage on shots taken in the paint (but not at the rim) with 0 - 10 seconds remaining on the shot clock.
+paint2FgPctS12,FG%,PAINT2 FG% (10-20s),Paint 2s FG% (10-20s on Shot Clock),In The Paint 2s FG% with 10-20 Secs on Shot Clock,pos,pct,Field goal percentage on shots taken in the paint (but not at the rim) with 10 - 20 seconds remaining on the shot clock.
+paint2FgPctS23,FG%,PAINT2 FG% (20-30s),Paint 2s FG% (20-30s on Shot Clock),In The Paint 2s FG% with 20-30 Secs on Shot Clock,pos,pct,Field goal percentage on shots taken in the paint (but not at the rim) with 20 - 30 seconds remaining on the shot clock.
+paint2Fga,FGA,PAINT2 FGA,Paint 2s FGA,In The Paint 2s FGA,pos,int,The total number of field goal attempts on shots taken in the paint (but not at the rim).
+paint2FgaFreq,FGA%,PAINT2 FGA%,Paint 2s FGA%,In The Paint 2s FGA%,pos,pct,Percentage of shots taken as in the paint 2-pointers (not at the rim).
+paint2FgaFreqAllS01,FGA%,PAINT2 FGA% (0-10s) A,Paint 2s FGA% (0-10s) % All,Paint 2s FGA% (0-10s) % of all shots,pos,pct,Percentage of all shots taken that were in the paint (but not at the rim) with 0 - 10 seconds remaining on the shot clock.
+paint2FgaFreqAllS12,FGA%,PAINT2 FGA% (10-20s) A,Paint 2s FGA% (10-20s) % All,Paint 2s FGA% (10-20s) % of all shots,pos,pct,Percentage of all shots taken that were in the paint (but not at the rim) with 10 - 20 seconds remaining on the shot clock.
+paint2FgaFreqAllS23,FGA%,PAINT2 FGA% (20-30s) A,Paint 2s FGA% (20-30s) % All,Paint 2s FGA% (20-30s) % of all shots,pos,pct,Percentage of all shots taken that were in the paint (but not at the rim) with 20 - 30 seconds remaining on the shot clock.
+paint2FgaFreqClockS01,FGA%,PAINT2 FGA% (0-10s) C,Paint 2s FGA% (0-10s) % Clock,Paint 2s FGA% (0-10s) % of 0-10s shots,pos,pct,Percentage of all shots taken with 0 - 10 seconds remaining on the shot clock that were in the paint (but not at the rim).
+paint2FgaFreqClockS12,FGA%,PAINT2 FGA% (10-20s) C,Paint 2s FGA% (10-20s) % Clock,Paint 2s FGA% (10-20s) % of 10-20s shots,pos,pct,Percentage of all shots taken with 10 - 20 seconds remaining on the shot clock that were in the paint (but not at the rim).
+paint2FgaFreqClockS23,FGA%,PAINT2 FGA% (20-30s) C,Paint 2s FGA% (20-30s) % Clock,Paint 2s FGA% (20-30s) % of 20-30s shots,pos,pct,Percentage of all shots taken with 20 - 30 seconds remaining on the shot clock that were in the paint (but not at the rim).
+paint2FgaFreqZoneS01,FGA%,PAINT2 FGA% (0-10s) Z,Paint 2s FGA% (0-10s) % Paint 2s,Paint 2s FGA% (0-10s) % of Paint 2s,pos,pct,Percentage of all shots in the paint (but not at the rim) that were taken with 0 - 10 seconds remaining on the shot clock.
+paint2FgaFreqZoneS12,FGA%,PAINT2 FGA% (10-20s) Z,Paint 2s FGA% (10-20s) % Paint 2s,Paint 2s FGA% (10-20s) % of Paint 2s,pos,pct,Percentage of all shots in the paint (but not at the rim) that were taken with 10 - 20 seconds remaining on the shot clock.
+paint2FgaFreqZoneS23,FGA%,PAINT2 FGA% (20-30s) Z,Paint 2s FGA% (20-30s) % Paint 2s,Paint 2s FGA% (20-30s) % of Paint 2s,pos,pct,Percentage of all shots in the paint (but not at the rim) that were taken with 20 - 30 seconds remaining on the shot clock.
+paint2FgaP100,FGA/100,PAINT2 FGA/100,Paint 2s FGA / 100,In The Paint 2s FGA / 100 Poss,pos,num,Field goal attempts on shots taken in the paint (but not at the rim) per 100 possessions played.
+paint2FgaP40,FGA/40,PAINT2 FGA/40,Paint 2s FGA / 40,In The Paint 2s FGA / 40 Mins,pos,num,Field goal attempts on shots taken in the paint (but not at the rim) per 40 minutes played.
+paint2FgaPg,FGA/G,PAINT2 FGA/G,Paint 2s FGA / Game,In The Paint 2s FGA / Game,pos,num,Field goal attempts on shots taken in the paint (but not at the rim) per game.
+paint2FgaS01,FGA,PAINT2 FGA (0-10s),Paint 2s FGA (0-10s),In The Paint 2s FGAs with 0-10 Secs on Shot Clock,pos,int,The total number of field goal attempts on shots taken in the paint (but not at the rim) with 0 - 10 seconds remaining on the shot clock.
+paint2FgaS12,FGA,PAINT2 FGA (10-20s),Paint 2s FGA (10-20s),In The Paint 2s FGAs with 10-20 Secs on Shot Clock,pos,int,The total number of field goal attempts on shots taken in the paint (but not at the rim) with 10 - 20 seconds remaining on the shot clock.
+paint2FgaS23,FGA,PAINT2 FGA (20-30s),Paint 2s FGA (20-30s),In The Paint 2s FGAs with 20-30 Secs on Shot Clock,pos,int,The total number of field goal attempts on shots taken in the paint (but not at the rim) with 20 - 30 seconds remaining on the shot clock.
+paint2Fgm,FGM,PAINT2 FGM,Paint 2s FGM,In The Paint 2s FGM,pos,int,The total number of field goals made on shots taken in the paint (but not at the rim).
+paint2FgmA,aFGM,PAINT2 aFGM,Assisted Paint 2s,Assisted In The Paint 2s,pos,int,The total number of assisted paint 2-pointers (not at the rim) made by the player or team.
+paint2FgmAP100,aFGM/100,PAINT2 aFGM/100,Assisted Paint 2s / 100 Poss,Assisted In The Paint 2s / 100 Poss,pos,num,"The number of assisted paint 2-pointers (not at the rim) made by the player or team, per 100 possessions played."
+paint2FgmAP40,aFGM/40,PAINT2 aFGM/40,Assisted Paint 2s / 40 Mins,Assisted In The Paint 2s / 40 Mins,pos,num,"The number of assisted paint 2-pointers (not at the rim) made by the player or team, per 40 minutes played."
+paint2FgmAPg,aFGM/G,PAINT2 aFGM/G,Assisted Paint 2s / Game,Assisted In The Paint 2s / Game,pos,num,"The number of assisted paint 2-pointers (not at the rim) made by the player or team, per game."
+paint2FgmS01,FGM,PAINT2 FGM (0-10s),Paint 2s FGM (0-10s),In The Paint 2s FGMs with 0-10 Secs on Shot Clock,pos,int,The total number of field goals made on shots taken in the paint (but not at the rim) with 0 - 10 seconds remaining on the shot clock.
+paint2FgmS12,FGM,PAINT2 FGM (10-20s),Paint 2s FGM (10-20s),In The Paint 2s FGMs with 10-20 Secs on Shot Clock,pos,int,The total number of field goals made on shots taken in the paint (but not at the rim) with 10 - 20 seconds remaining on the shot clock.
+paint2FgmS23,FGM,PAINT2 FGM (20-30s),Paint 2s FGM (20-30s),In The Paint 2s FGMs with 20-30 Secs on Shot Clock,pos,int,The total number of field goals made on shots taken in the paint (but not at the rim) with 20 - 30 seconds remaining on the shot clock.
+paint2FgmU,uFGM,PAINT2 uFGM,,,,,
+paint2Orb,ORB,PAINT2 ORB,Paint 2s Off Rebounds,In The Paint 2s Offensive Rebounds,pos,int,The total number of offensive rebounds grabbed on the team's missed shots in the paint (but not at the rim).
+paint2OrbChnc,CHNC,PAINT2 ORB CHNC,Paint 2s Off Rebound Chances,In The Paint 2s Offensive Rebound Chances,pos,int,The total number of offensive rebounds chances (offensive rebounds grabbed plus opponent defensive rebounds) on the team's missed shots in the paint (but not at the rim).
+paint2OrbPct,ORB%,PAINT2 ORB%,Paint 2s Off Rebound Pct,In The Paint 2s Offensive Rebounding Percentage,pos,pct,Percentage of the team's missed shots in the paint (but not at the rim) that were offensive rebounded by the team.
+paint2Reb,REB,PAINT2 REB,Paint 2s Rebounds,Paint 2s Rebounds,pos,int,The total number of rebounds grabbed on the team's and opponent's missed shots in the paint (but not at the rim).
+paint2RebChnc,CHNC,PAINT2 REB CHNC,Paint 2s Rebound Chances,Paint 2s Rebound Chances,pos,int,The total number of rebounds chances (rebounds grabbed plus opponent rebounds) on the team's and opponent's missed shots in the paint (but not at the rim).
+paint2RebPct,REB%,PAINT2 REB%,Midrange 2s Rebound Pct,Paint 2s Rebounding Percentage,pos,pct,Percentage of the team's and opponent's missed shots in the paint (but not at the rim) that were rebounded by the team.
+pbFgPct,PB FG%,PB FG%,Putback FG%,Putback FG%,pos,pct,"Field goal percentage on field goal attempts within 6 seconds of an offensive rebound, taken by the same player who grabbed the offensive rebound."
+pbFga,PB FGA,PB FGA,Putback FGAs,Putback FGAs,pos,int,"Field goal attempts within 6 seconds of an offensive rebound, by the same player who grabbed the offensive rebound."
+pbFgaFreq,PB FGA%,PB FGA%,Putback FGA Freq,Putback FGA Freq,pos,pct,The percentage of all field goal attempts that are putback field goal attempts.
+pbFgaP100,PB FGA/100,PB FGA/100,Putback FGA / 100,Putback FGA / 100,pos,num,Putback field goal attempts per 100 possessions played.
+pbFgaP40,PB FGA/40,PB FGA/40,Putback FGA / 40,Putback FGA / 40,pos,num,Putback field goal attempts per 40 minutes played.
+pbFgaPg,PB FGA/G,PB FGA/G,Putback FGA / Game,Putback FGA / Game,pos,num,Putback field goal attempts per game.
+pbFgm,PB FGM,PB FGM,Putback FGMs,Putback FGMs,pos,int,"Field goals made within 6 seconds of an offensive rebound, by the same player who grabbed the offensive rebound."
+pctAst2,,%AST2,,,,,
+pctAst3,,%AST3,,,,,
+pctAstAtb3,%AST,%AST ATB3,% Asts Above Break 3s,% Asts Above Break 3s,pos,pct,The percentage of total assists that were assists on above the break 3s.
+pctAstAtr2,%AST,%AST ATR2,% Asts At Rim,% Asts At Rim,pos,pct,The percentage of total assists that were assists at the rim.
+pctAstC3,%AST,%AST C3,% Asts Corner 3s,% Asts Corner 3s,pos,pct,The percentage of total assists that were assists on corner 3s.
+pctAstDunk,%AST,%AST DUNK,% Asts Dunks,% Asts Dunks,pos,pct,The percentage of total assists that were assists on dunks.
+pctAstMid2,%AST,%AST MID2,% Asts Midrange,% Asts Midrange,pos,pct,The percentage of total assists that were assists in the midrange.
+pctAstPaint2,%AST,%AST PAINT2,% Asts In Paint,% Asts In Paint,pos,pct,The percentage of total assists that were assists in the paint.
+pctAstRim3s,,,,,,,
+pctOfTeamAst,%TM AST,%TM AST,% of Team Assists,% of Team Assists,pos,pct,
+pctOfTeamFga,%TM FGA,%TM FGA,% of Team FGAs,% of Team FGAs,pos,pct,
+pctOfTeamFta,%TM FTA,%TM FTA,% of Team Free Throws,% of Team Free Throws,pos,pct,
+pctOfTeamTov,%TM TOV,%TM TOV,% of Team Turnovers,% of Team Turnovers,neg,pct,
+pf,PF,PF,Personal Fouls,Personal Fouls,neg,int,The total number of personal fouls committed.
+pfEff,PF Eff,PF Eff,PF Efficiency,Personal Foul Efficiency,pos,ratio,The ratio of steals +  blocks to personal fouls committed by the player or team.
+pfMins,MinsPF,Mins at PF,Minutes at Power Forward,Minutes at Power Forward,pos,int,"An estimate of the number of a player's minutes played at Power Forward. Estimates are derived solely from player height and Guard, Forward, Center positional designations. Please refer to each team's positional rankings, and interpret and utilize positional estimates with a grain of salt."
+pfP100,PF/100,PF/100,PFs / 100 Poss,Personal Fouls / 100 Poss,neg,num,An estimate of the number of personal fouls committed per 100 possessions played.
+pfP40,PF/40,PF/40,PFs / 40 Mins,Personal Fouls / 40 Mins,neg,num,The number of personal fouls committed per 40 minutes played.
+pfPct,PF%,% at PF,% Minutes at Power Forward,% Minutes at Power Forward,pos,pct,"An estimate of the percentage of a player's minutes played at Power Forward. Estimates are derived solely from player height and Guard, Forward, Center positional designations. Please refer to each team's positional rankings, and interpret and utilize positional estimates with a grain of salt."
+pfPg,PF/G,PF/G,PFs / Game,Personal Fouls / Game,neg,num,The number of personal fouls committed per game.
+pfd,PFD,PFD,Personal Fouls Drawn,Personal Fouls Drawn,pos,int,The total number of personal fouls drawn.
+pfdP100,PFD/100,PFD/100,PFDs / 100 Poss,Personal Fouls Drawn / 100 Poss,pos,num,An estimate of the number of personal fouls drawn per 100 possessions played.
+pfdP40,PFD/40,PFD/40,PFDs / 40 Mins,Personal Fouls Drawn / 40 Mins,pos,num,The number of personal fouls drawn per 40 minutes played.
+pfdPerFga,PFD/FGA,PFD/FGA,PF Drawn / FGA,PF Drawn / FGA,pos,ratio,
+pfdPg,PFD/G,PFD/G,PFDs / Game,Personal Fouls Drawn / Game,pos,num,The number of personal fouls drawn per game.
+pgMins,MinsPG,Mins at PG,Minutes at Point Guard,Minutes at Point Guard,pos,int,"An estimate of the number of a player's minutes played at Point Guard. Estimates are derived solely from player height and Guard, Forward, Center positional designations. Please refer to each team's positional rankings, and interpret and utilize positional estimates with a grain of salt."
+pgPct,PG%,% at PG,% Minutes at Point Guard,% Minutes at Point Guard,pos,pct,"An estimate of the percentage of a player's minutes played at Point Guard. Estimates are derived solely from player height and Guard, Forward, Center positional designations. Please refer to each team's positional rankings, and interpret and utilize positional estimates with a grain of salt."
+pitp,PITP,PITP PTS,Points In The Paint,Points In The Paint,pos,int,The total number of points in the paint.
+pitpP100,PITP/100,PITP PTS/100,Paint Pts / 100 Poss,Points In The Paint / 100 Poss,pos,num,An estimate of the number of points in the paint per 100 possessions played.
+pitpP40,PITP/40,PITP PTS/40,Paint Pts / 40 Mins,Points In The Paint / 40 Mins,pos,num,The number of points in the paint per 40 minutes played.
+pitpPctPts,%PITP,%PITP,% Pts in Paint,Points in the Paint % of Total Points,pos,pct,The percentage of all points scored by the player or team that were points in the paint.
+pitpPg,PITP/G,PITP PTS/G,Paint Pts / Game,Points In The Paint / Game,pos,num,The number of points in the paint per game.
+plusMinus,+/-,Plus-Minus,Plus-Minus,Plus-Minus,pos,int,
+positionGame,,,,,,,
+positionNum,,,"G = 1, F = 2, C = 3, Null = 4","G = 1, F = 2, C = 3, Null = 4",,,
+poss,POSS,POSS,Possessions,Possessions,pos,int,The total number of possessions.
+possPbp,,,,,,,
+possTm,,,,,,,
+potov,POTOV,POTOV,Points Off TOVs,Points Off Turnovers,pos,int,The total number of points off turnovers.
+potovP100,POTOV/100,POTOV/100,POTOV / 100 Poss,Points off Turnovers / 100 Poss,pos,num,An estimate of the number of points off turnovers per 100 possessions played.
+potovP40,POTOV/40,POTOV/40,POTOV / 40 Mins,Points off Turnovers / 40 Mins,pos,num,The number of points off turnovers per 40 minutes played.
+potovPg,POTOV/G,POTOV/G,POTOV / Game,Points Off Turnovers / Game,pos,num,The number of points off turnovers per game.
+ptsAgst,,,,,,,
+ptsAgstBox,,,,,,,
+ptsAstd,,,,,,,
+ptsAstdPct,ASTD%,PTS ASTD%,Points Assisted Pct,Points Assisted Pct,pos,pct,The percentage of points scored that were assisted.
+ptsOt,,,,,,,
+ptsP1,,,,,,,
+ptsP2,,,,,,,
+ptsP3,,,,,,,
+ptsP4,,,,,,,
+ptsScored,PTS,PTS,Points Scored,Points Scored,pos,int,The total number of points scored.
+ptsScoredBox,,,,,,,
+ptsScoredP100,PTS/100,PTS/100,Points / 100 Poss,Points Scored / 100 Poss,pos,num,An estimate of the number of points scored per 100 possessions played.
+ptsScoredP40,PTS/40,PTS/40,Points / 40 Mins,Points Scored / 40 Mins,pos,num,The number of points scored per 40 minutes played.
+ptsScoredPg,PTS/G,PTS/G,Points / Game,Points Scored / Game,pos,num,The number of points scored per game.
+ptsScoredTm,,,,,,,
+quadAgst,QUAD,QUAD,Quadrant Against,Quadrant Against,neg,int,"Quad 1, 2, 3, or 4 Game."
+rb2FgPct,FG%,RB2 FG%,Right Baseline 2s FG%,Right Baseline 2s FG%,pos,pct,Field goal percentage on right baseline 2-pointers.
+rb2Fga,FGA,RB2 FGA,Right Baseline 2s FGA,Right Baseline 2s FGA,pos,int,Field goal attempts on right baseline 2-pointers.
+rb2FgaFreq,FGA%,RB2 FGA%,Right Baseline 2s FGA%,Right Baseline 2s FGA%,pos,pct,Percentage of shots taken as right baseline 2-pointers.
+rb2FgaP100,FGA/100,RB2 FGA/100,Right Baseline 2s FGA / 100 Poss,Right Baseline 2s FGA / 100 Poss,pos,num,Field goal attempts on right baseline 2-pointers per 100 possessions played.
+rb2FgaP40,FGA/40,RB2 FGA/40,Right Baseline 2s FGA / 40 Mins,Right Baseline 2s FGA / 40 Mins,pos,num,Field goal attempts on right baseline 2-pointers per 40 minutes played.
+rb2FgaPg,FGA/G,RB2 FGA/G,Right Baseline 2s FGA / Game,Right Baseline 2s FGA / Game,pos,num,Field goal attempts on right baseline 2-pointers per game.
+rb2Fgm,FGM,RB2 FGM,Right Baseline 2s FGM,Right Baseline 2s FGM,pos,int,Field goals made on right baseline 2-pointers.
+rc3FgPct,FG%,RC3 FG%,Right Corner 3s FG%,Right Corner 3s FG%,pos,pct,Field goal percentage on right corner 3-pointers.
+rc3Fga,FGA,RC3 FGA,Right Corner 3s FGA,Right Corner 3s FGA,pos,int,Field goal attempts on right corner 3-pointers.
+rc3FgaFreq,FGA%,RC3 FGA%,Right Corner 3s FGA%,Right Corner 3s FGA%,pos,pct,Percentage of shots taken as right corner 3-pointers.
+rc3FgaP100,FGA/100,RC3 FGA/100,Right Corner 3s FGA / 100 Poss,Right Corner 3s FGA / 100 Poss,pos,num,Field goal attempts on right corner 3-pointers per 100 possessions played.
+rc3FgaP40,FGA/40,RC3 FGA/40,Right Corner 3s FGA / 40 Mins,Right Corner 3s FGA / 40 Mins,pos,num,Field goal attempts on right corner 3-pointers per 40 minutes played.
+rc3FgaPg,FGA/G,RC3 FGA/G,Right Corner 3s FGA / Game,Right Corner 3s FGA / Game,pos,num,Field goal attempts on right corner 3-pointers per game.
+rc3Fgm,FGM,RC3 FGM,Right Corner 3s FGM,Right Corner 3s FGM,pos,int,Field goals made on right corner 3-pointers.
+re2FgPct,FG%,RE2 FG%,Right Elbow 2s FG%,Right Elbow 2s FG%,pos,pct,Field goal percentage on right elbow 2-pointers.
+re2Fga,FGA,RE2 FGA,Right Elbow 2s FGA,Right Elbow 2s FGA,pos,int,Field goal attempts on right elbow 2-pointers.
+re2FgaFreq,FGA%,RE2 FGA%,Right Elbow 2s FGA%,Right Elbow 2s FGA%,pos,pct,Percentage of shots taken as right elbow 2-pointers.
+re2FgaP100,FGA/100,RE2 FGA/100,Right Elbow 2s FGA / 100 Poss,Right Elbow 2s FGA / 100 Poss,pos,num,Field goal attempts on right elbow 2-pointers per 100 possessions played.
+re2FgaP40,FGA/40,RE2 FGA/40,Right Elbow 2s FGA / 40 Mins,Right Elbow 2s FGA / 40 Mins,pos,num,Field goal attempts on right elbow 2-pointers per 40 minutes played.
+re2FgaPg,FGA/G,RE2 FGA/G,Right Elbow 2s FGA / Game,Right Elbow 2s FGA / Game,pos,num,Field goal attempts on right elbow 2-pointers per game.
+re2Fgm,FGM,RE2 FGM,Right Elbow 2s FGM,Right Elbow 2s FGM,pos,int,Field goals made on right elbow 2-pointers.
+reb,REB,REB,Rebounds,Total Rebounds,pos,int,The total number of rebounds grabbed.
+rebAgst,REB,REB AGST,Opponent Rebounds,Opponent Rebounds,neg,int,The total number of rebounds by the opponent.
+rebChnc,CHNC,REB CHNC,REB Chances,REB Chances,pos,int,
+rebP100,REB/100,REB/100,Rebs / 100 Poss,Total Rebounds / 100 Poss,pos,num,An estimate of the number of rebounds per 100 possessions played.
+rebP40,REB/40,REB/40,Rebs / 40 Mins,Total Rebounds / 40 Mins,pos,num,The number of rebounds per 40 minutes played.
+rebPct,REB%,REB%,Rebound Pct,Rebound Percentage,pos,pct,"Team: Percentage of total rebound chances (team rebounds plus opponent rebounds) that were rebounded by the team.,  Player: An estimate of the percentage of available rebounds a player grabbed while he was on the floor."
+rebPg,REB/G,REB/G,Rebs / Game,Total Rebounds / Game,pos,num,The number of rebounds per game.
+rebTm,,,,,,,
+rim3sAst,AST,Rim + 3s AST,At Rim + 3s Assists,At The Rim + 3s Assists,pos,int,The total number of assists where the shooter scored either at the rim (within 4.5 feet of the basket) or on a three pointer.
+rim3sAstP40,AST/40,Rim + 3s AST/40,At Rim + 3s Assists / 40 Mins,At The Rim + 3s Assists / 40 Mins,pos,num,"The total number of assists per 40 minutes where the shooter scored either at the rim (within 4.5 feet of the basket), or on a three pointer."
+rim3sAstdPct,ASTD%,Rim + 3s ASTD%,At Rim + 3s Assisted Pct,At The Rim + 3s Assisted Pct,pos,pct,The percentage of shots made either at the rim (within 4.5 feet of the basket) or on a three pointer that were assisted.
+rim3sEfgPct,eFG%,Rim + 3s eFG%,At Rim + 3s eFG%,At The Rim + 3s eFG%,pos,pct,Effective field goal percentage on shots at the rim (within 4.5 feet of the basket) as well as three pointers.
+rim3sFgPct,FG%,Rim + 3s FG%,At Rim + 3s FG%,At The Rim + 3s FG%,pos,pct,Field goal percentage on shots at the rim (within 4.5 feet of the basket) as well as three pointers.
+rim3sFga,FGA,Rim + 3s FGA,At Rim + 3s FGA,At The Rim + 3s FGA,pos,int,Field goal attempts at the rim (within 4.5 feet of the basket) and on three pointers.
+rim3sFgaFreq,FGA%,Rim + 3s FGA%,At Rim + 3s FGA%,At The Rim + 3s FGA%,pos,pct,Percentage of shots taken either at the rim (within 4.5 feet of the basket) or as a three pointer.
+rim3sFgaP100,FGA/100,Rim + 3s FGA/100,At Rim + 3s FGA / 100,At The Rim + 3s FGA / 100 Poss,pos,num,"Field goal attempts either at the rim (within 4.5 feet of the basket) or on three pointers, per 100 possessions played."
+rim3sFgaP40,FGA/40,Rim + 3s FGA/40,At Rim + 3s FGA / 40,At The Rim + 3s FGA / 40 Mins,pos,num,"Field goal attempts either at the rim (within 4.5 feet of the basket) or on three pointers, per 40 minutes played."
+rim3sFgaPg,FGA/G,Rim + 3s FGA/G,At Rim + 3s FGA / Game,At The Rim + 3s FGA / Game,pos,num,"Field goal attempts either at the rim (within 4.5 feet of the basket) or on three pointers, per game."
+rim3sFgm,FGM,Rim + 3s FGM,At Rim + 3s FGM,At The Rim + 3s FGM,pos,int,Field goals made either at the rim (within 4.5 feet of the basket) or on three pointers.
+rim3sFgmA,aFGM,Rim + 3s aFGM,At Rim + 3s Assisted FGM,At The Rim + 3s Assisted FGM,pos,int,The total number of assisted shots made at the rim and on three pointers made by the player or team.
+rim3sFgmAP100,aFGM/100,Rim + 3s aFGM/100,At Rim + 3s Assisted FGM / 100 Poss,At The Rim + 3s Assisted FGM / 100 Poss,pos,num,"The number of assisted shots made at the rim (within 4.5 feet of the basket) and on three pointers made by the player or team, per 100 possessions played."
+rim3sFgmAP40,aFGM/40,Rim + 3s aFGM/40,At Rim + 3s Assisted FGM / 40 Mins,At The Rim + 3s Assisted FGM / 40 Mins,pos,num,"The number of assisted shots made at the rim (within 4.5 feet of the basket) and on three pointers made by the player or team, per 40 minutes played."
+rim3sFgmAPg,aFGM/G,Rim + 3s aFGM/G,At Rim + 3s Assisted FGM / Game,At The Rim + 3s Assisted FGM / Game,pos,num,"The number of assisted shots made at the rim (within 4.5 feet of the basket) and on three pointers made by the player or team, per game."
+rim3sFgmU,uFGM,Rim + 3s uFGM,At Rim + 3s Unassisted FGM,At The Rim + 3s Unassisted FGM,pos,int,The total number of unassisted shots made at the rim (within 4.5 feet of the basket) and on three pointers made by the player or team.
+rw3FgPct,FG%,RW3 FG%,Right Wing 3s FG%,Right Wing 3s FG%,pos,pct,Field goal percentage on right wing 3-pointers.
+rw3Fga,FGA,RW3 FGA,Right Wing 3s FGA,Right Wing 3s FGA,pos,int,Field goal attempts on right wing 3-pointers.
+rw3FgaFreq,FGA%,RW3 FGA%,Right Wing 3s FGA%,Right Wing 3s FGA%,pos,pct,Percentage of shots taken as right wing 3-pointers.
+rw3FgaP100,FGA/100,RW3 FGA/100,Right Wing 3s FGA / 100 Poss,Right Wing 3s FGA / 100 Poss,pos,num,Field goal attempts on right wing 3-pointers per 100 possessions played.
+rw3FgaP40,FGA/40,RW3 FGA/40,Right Wing 3s FGA / 40 Mins,Right Wing 3s FGA / 40 Mins,pos,num,Field goal attempts on right wing 3-pointers per 40 minutes played.
+rw3FgaPg,FGA/G,RW3 FGA/G,Right Wing 3s FGA / Game,Right Wing 3s FGA / Game,pos,num,Field goal attempts on right wing 3-pointers per game.
+rw3Fgm,FGM,RW3 FGM,Right Wing 3s FGM,Right Wing 3s FGM,pos,int,Field goals made on right wing 3-pointers.
+scp,SCP,SCP PTS,2nd Chance Points,2nd Chance Points,pos,int,The total number of second chance points.
+scpP100,SCP/100,SCP PTS/100,2nd Pts / 100 Poss,2nd Chance Points / 100 Poss,pos,num,An estimate of the number of second chance points per 100 possessions played.
+scpP40,SCP/40,SCP PTS/40,2nd Pts / 40 Mins,2nd Chance Points / 40 Mins,pos,num,The number of second chance points per 40 minutes played.
+scpPctPts,%SCP,%SCP,% Pts on 2nd Chance,2nd Chance Points % of Total Points,pos,pct,The percentage of all points scored by the player or team that were second chance points.
+scpPg,SCP/G,SCP PTS/G,2nd Pts / Game,2nd Chance Points / Game,pos,num,The number of second chance points per game.
+secs,,,,,,,
+secsCutoffPctile,,,,,,,
+sfMins,,,,,,,
+sfPct,SF%,% at SF,% Minutes at Small Forward,% Minutes at Small Forward,pos,pct,"An estimate of the percentage of a player's minutes played at Small Forward. Estimates are derived solely from player height and Guard, Forward, Center positional designations. Please refer to each team's positional rankings, and interpret and utilize positional estimates with a grain of salt."
+sfl,SFL,SFL,,,,,
+sfl2Drawn,2SFLD,2SFLD,2P SFLs Drawn,2-Point Shooting Fouls Drawn,pos,int,The total number of 2-point shooting fouls drawn.
+sfl2DrawnP100,2SFLD/100,2SFLD/100,2P SFLs Dr / 100 Poss,2-Point Shooting Fouls Drawn / 100 Poss,pos,num,The number of 2-point shooting fouls drawn per 100 possessions.
+sfl2DrawnP40,2SFLD/40,2SFLD/40,2P SFLs Dr / 40 Mins,2-Point Shooting Fouls Drawn / 40 Mins,pos,num,The number of 2-point shooting fouls drawn per 40 minutes.
+sfl2DrawnPct,2SFLD%,2SFLD%,2P SFLD Pct,2-Point Shooting Fouled Pct,pos,pct,The percentage of 2-point shot attempts where a foul was drawn.
+sfl2DrawnPg,2SFLD/G,2SFLD/G,2P SFLs Dr / Game,2-Point Shooting Fouls Drawn / Game,pos,num,The number of 2-point shooting fouls drawn per game.
+sfl2Pts,,,,,,,
+sfl3Drawn,3SFLD,3SFLD,3P SFLs Drawn,3-Point Shooting Fouls Drawn,pos,int,The total number of 3-point shooting fouls drawn.
+sfl3DrawnP100,3SFLD/100,3SFLD/100,3P SFLs Dr / 100 Poss,3-Point Shooting Fouls Drawn / 100 Poss,pos,num,The number of 3-point shooting fouls drawn per 100 possessions.
+sfl3DrawnP40,3SFLD/40,3SFLD/40,3P SFLs Dr / 40 Mins,3-Point Shooting Fouls Drawn / 40 Mins,pos,num,The number of 3-point shooting fouls drawn per 40 minutes.
+sfl3DrawnPct,3SFLD%,3SFLD%,3P SFLD Pct,3-Point Shooting Fouled Pct,pos,pct,The percentage of 3-point shot attempts where a foul was drawn.
+sfl3DrawnPg,3SFLD/G,3SFLD/G,3P SFLs Dr / Game,3-Point Shooting Fouls Drawn / Game,pos,num,The number of 3-point shooting fouls drawn per game.
+sfl3Pts,,,,,,,
+sflAnd1,,,,,,,
+sflDrawn,SFLD,SFLD,SFLs Drawn,Shooting Fouls Drawn,pos,int,The total number of shooting fouls drawn.
+sflDrawnP100,SFLD/100,SFLD/100,SFLs Drawn / 100 Poss,Shooting Fouls Drawn / 100 Poss,pos,num,The number of shooting fouls drawn per 100 possessions.
+sflDrawnP40,SFLD/40,SFLD/40,SFLs Drawn / 40 Mins,Shooting Fouls Drawn / 40 Mins,pos,num,The number of shooting fouls drawn per 40 minutes.
+sflDrawnPct,SFLD%,SFLD%,SFLD Pct,Shooting Fouled Percentage,pos,pct,The percentage of shot attempts where a foul was drawn.
+sflDrawnPg,SFLD/G,SFLD/G,SFLs Drawn / Game,Shooting Fouls Drawn / Game,pos,num,The number of shooting fouls drawn per game.
+sgMins,,,,,,,
+sgPct,SG%,% at SG,% Minutes at Shooting Guard,% Minutes at Shooting Guard,pos,pct,"An estimate of the percentage of a player's minutes played at Shooting Guard. Estimates are derived solely from player height and Guard, Forward, Center positional designations. Please refer to each team's positional rankings, and interpret and utilize positional estimates with a grain of salt."
+shotAtt,ATT,SHOT ATT,Shot Attempts (inc SFLs),Shot Attempts (inc SFLs),pos,int,"The number of field goal attempts plus shooting fouls drawn on missied shots. Effectively, the number of shot attempts by the player or team."
+shotAtt2P,ATT2,2P SHOT ATT,2P Shot Attempts (inc SFLs),2P Shot Attempts (inc SFLs),pos,int,"The number of 2-point field goal attempts plus shooting fouls drawn on missied shots. Effectively, the number of 2-point shot attempts by the player or team."
+shotAtt3P,ATT3,3P SHOT ATT,3P Shot Attempts (inc SFLs),3P Shot Attempts (inc SFLs),pos,int,"The number of 3-point field goal attempts plus shooting fouls drawn on missied shots. Effectively, the number of 3-point shot attempts by the player or team."
+sht2FgPct,FG%,SHT2 FG%,Short Distance 2s FG%,Short Distance 2s FG%,pos,pct,Field goal percentage on 4-10 foot 2-pointers.
+sht2Fga,FGA,SHT2 FGA,Short Distance 2s FGA,Short Distance 2s FGA,pos,int,Field goal attempts on 4-10 foot 2-pointers.
+sht2FgaFreq,FGA%,SHT2 FGA%,Short Distance 2s FGA%,Short Distance 2s FGA%,pos,pct,Percentage of shots taken as 4-10 foot 2-pointers.
+sht2FgaP100,FGA/100,SHT2 FGA/100,Short Distance 2s FGA / 100 Poss,Short Distance 2s FGA / 100 Poss,pos,num,Field goal attempts on 4-10 foot 2-pointers per 100 possessions played.
+sht2FgaP40,FGA/40,SHT2 FGA/40,Short Distance 2s FGA / 40 Mins,Short Distance 2s FGA / 40 Mins,pos,num,Field goal attempts on 4-10 foot 2-pointers per 40 minutes played.
+sht2FgaPg,FGA/G,SHT2 FGA/G,Short Distance 2s FGA / Game,Short Distance 2s FGA / Game,pos,num,Field goal attempts on 4-10 foot 2-pointers per game.
+sht2Fgm,FGM,SHT2 FGM,Short Distance 2s FGM,Short Distance 2s FGM,pos,int,Field goals made on 4-10 foot 2-pointers.
+sht3FgPct,FG%,SHT3 FG%,Short Distance 3s FG%,Short Distance 3s FG%,pos,pct,Field goal percentage on under 25-foot 3-pointers.
+sht3Fga,FGA,SHT3 FGA,Short Distance 3s FGA,Short Distance 3s FGA,pos,int,Field goal attempts on under 25-foot 3-pointers.
+sht3FgaFreq,FGA%,SHT3 FGA%,Short Distance 3s FGA%,Short Distance 3s FGA%,pos,pct,Percentage of shots taken as under 25-foot 3-pointers.
+sht3FgaP100,FGA/100,SHT3 FGA/100,Short Distance 3s FGA / 100 Poss,Short Distance 3s FGA / 100 Poss,pos,num,Field goal attempts on under 25-foot 3-pointers per 100 possessions played.
+sht3FgaP40,FGA/40,SHT3 FGA/40,Short Distance 3s FGA / 40 Mins,Short Distance 3s FGA / 40 Mins,pos,num,Field goal attempts on under 25-foot 3-pointers per 40 minutes played.
+sht3FgaPg,FGA/G,SHT3 FGA/G,Short Distance 3s FGA / Game,Short Distance 3s FGA / Game,pos,num,Field goal attempts on under 25-foot 3-pointers per game.
+sht3Fgm,FGM,SHT3 FGM,Short Distance 3s FGM,Short Distance 3s FGM,pos,int,Field goals made on under 25-foot 3-pointers.
+slp2FgPct,FG%,SLP2 FG%,Short Left Paint 2s FG%,Short Left Paint 2s FG%,pos,pct,Field goal percentage on short left paint 2-pointers.
+slp2Fga,FGA,SLP2 FGA,Short Left Paint 2s FGA,Short Left Paint 2s FGA,pos,int,Field goal attempts on short left paint 2-pointers.
+slp2FgaFreq,FGA%,SLP2 FGA%,Short Left Paint 2s FGA%,Short Left Paint 2s FGA%,pos,pct,Percentage of shots taken as short left paint 2-pointers.
+slp2FgaP100,FGA/100,SLP2 FGA/100,Short Left Paint 2s FGA / 100 Poss,Short Left Paint 2s FGA / 100 Poss,pos,num,Field goal attempts on short left paint 2-pointers per 100 possessions played.
+slp2FgaP40,FGA/40,SLP2 FGA/40,Short Left Paint 2s FGA / 40 Mins,Short Left Paint 2s FGA / 40 Mins,pos,num,Field goal attempts on short left paint 2-pointers per 40 minutes played.
+slp2FgaPg,FGA/G,SLP2 FGA/G,Short Left Paint 2s FGA / Game,Short Left Paint 2s FGA / Game,pos,num,Field goal attempts on short left paint 2-pointers per game.
+slp2Fgm,FGM,SLP2 FGM,Short Left Paint 2s FGM,Short Left Paint 2s FGM,pos,int,Field goals made on short left paint 2-pointers.
+sos,,,,,,,
+srp2FgPct,FG%,SRP2 FG%,Short Right Paint 2s FG%,Short Right Paint 2s FG%,pos,pct,Field goal percentage on short right paint 2-pointers.
+srp2Fga,FGA,SRP2 FGA,Short Right Paint 2s FGA,Short Right Paint 2s FGA,pos,int,Field goal attempts on short right paint 2-pointers.
+srp2FgaFreq,FGA%,SRP2 FGA%,Short Right Paint 2s FGA%,Short Right Paint 2s FGA%,pos,pct,Percentage of shots taken as short right paint 2-pointers.
+srp2FgaP100,FGA/100,SRP2 FGA/100,Short Right Paint 2s FGA / 100 Poss,Short Right Paint 2s FGA / 100 Poss,pos,num,Field goal attempts on short right paint 2-pointers per 100 possessions played.
+srp2FgaP40,FGA/40,SRP2 FGA/40,Short Right Paint 2s FGA / 40 Mins,Short Right Paint 2s FGA / 40 Mins,pos,num,Field goal attempts on short right paint 2-pointers per 40 minutes played.
+srp2FgaPg,FGA/G,SRP2 FGA/G,Short Right Paint 2s FGA / Game,Short Right Paint 2s FGA / Game,pos,num,Field goal attempts on short right paint 2-pointers per game.
+srp2Fgm,FGM,SRP2 FGM,Short Right Paint 2s FGM,Short Right Paint 2s FGM,pos,int,Field goals made on short right paint 2-pointers.
+stl,STL,STL,Steals,Steals,pos,int,The total number of steals.
+stlAgst,STL,STL AGST,Opponent Steals,Opponent Steals,neg,int,The total number of steals by the opponent.
+stlP100,STL/100,STL/100,Steals / 100 Poss,Steals / 100 Poss,pos,num,An estimate of the number of steals per 100 possessions played.
+stlP40,STL/40,STL/40,Steals / 40 Mins,Steals / 40 Mins,pos,num,The number of steals per 40 minutes played.
+stlPct,STL%,STL%,Steal Pct,Steal Percentage,pos,pct,"Team: Percentage of the opponent's possessions that end with a steal by the team.,  Player: An estimate of the percentage of opponent possessions that end with a steal by the player while he was on the floor."
+stlPerPf,STL/PF,STL/PF,Steals / PF,Steals / Personal Foul,pos,ratio,The ratio of steals to personal fouls committed by the player or team.
+stlPg,STL/G,STL/G,Steals / Game,Steals / Game,pos,num,The number of steals per game.
+tf,,,,,,,
+tmDrb,,,,,,,
+tmOrb,,,,,,,
+tmReb,,,,,,,
+tmTov,,,,,,,
+tok3FgPct,FG%,TOK3 FG%,Top of Key 3s FG%,Top of Key 3s FG%,pos,pct,Field goal percentage on top of key 3-pointers.
+tok3Fga,FGA,TOK3 FGA,Top of Key 3s FGA,Top of Key 3s FGA,pos,int,Field goal attempts on top of key 3-pointers.
+tok3FgaFreq,FGA%,TOK3 FGA%,Top of Key 3s FGA%,Top of Key 3s FGA%,pos,pct,Percentage of shots taken as top of key 3-pointers.
+tok3FgaP100,FGA/100,TOK3 FGA/100,Top of Key 3s FGA / 100 Poss,Top of Key 3s FGA / 100 Poss,pos,num,Field goal attempts on top of key 3-pointers per 100 possessions played.
+tok3FgaP40,FGA/40,TOK3 FGA/40,Top of Key 3s FGA / 40 Mins,Top of Key 3s FGA / 40 Mins,pos,num,Field goal attempts on top of key 3-pointers per 40 minutes played.
+tok3FgaPg,FGA/G,TOK3 FGA/G,Top of Key 3s FGA / Game,Top of Key 3s FGA / Game,pos,num,Field goal attempts on top of key 3-pointers per game.
+tok3Fgm,FGM,TOK3 FGM,Top of Key 3s FGM,Top of Key 3s FGM,pos,int,Field goals made on top of key 3-pointers.
+totalMins,MP*,TOTAL MP,Minutes Played,Minutes Played,pos,int,
+tov,TOV,TOV,Turnovers,Turnovers,neg,int,The total number of turnovers.
+tovAgst,TOV,TOV AGST,Opponent Turnovers,Opponent Turnovers,pos,int,The total number of turnovers by the opponent.
+tovP100,TOV/100,TOV/100,TOVs / 100 Poss,Turnovers / 100 Poss,neg,num,An estimate of the number of turnovers per 100 possessions played.
+tovP40,TOV/40,TOV/40,TOVs / 40 Mins,Turnovers / 40 Mins,neg,num,The number of turnovers per 40 minutes played.
+tovPct,TOV%,TOV%,Turnover Pct,Turnover Percentage,neg,pct,"Team: Percentage of the team's possessions that ended in a turnover.,  Player: The percentage of possessions used by the player that ends in a turnover."
+tovPctAdj,TOV% (Adj*),TOV% (Adj*),Turnover Pct (Adj*),Adjusted Turnover Percentage,neg,pct,
+tovPctAdjGap,--->,TOV% Adj,Adjustment to TOV%,Adjustment to TOV%,neg,pct,
+tovPg,TOV/G,TOV/G,TOVs / Game,Turnovers / Game,neg,num,The number of turnovers per game.
+tovTm,,,,,,,
+tsPct,TS%,TS%,True Shooting %,True Shooting Percentage,pos,pct,"A measure of a player or team's shooting efficiency that takes into account field goals, 3-point field goals, and free throws."
+tsa,,,,,,,
+ttsPct,,,,,,,
+usagePct,USG%,USG%,Usage Pct,Usage Percentage,pos,pct,
+winPct,WIN%,WIN%,Winning Pct,Winning Percentage,pos,pct,
+winPctExp,,,,,,,
+astdPct,ASTD%,ASTD%,Assisted Pct,Assisted Pct,pos,pct,The percentage of shots made that were assisted.
+atb3,ATB3,ATB3,Above Break 3s,Above Break 3s,,,Shooting stats on above the break 3s
+atr2,ATR2,ATR2,At The Rim,At The Rim,,,Shooting stats at the rim
+behindHoop,BH2,BH2,Behind Hoop,Behind Hoop,,,Shooting stats on shots taken behind the rim
+c3,C3,C3,Corner 3s,Corner 3s,,,Shooting stats on corner 3s
+chnc,CHNC,CHNC,Chances,Chances,pos,int,The total number of chances.
+coefficient,Estimate,Estimate,,,pos,num3,Regression coefficients estimate the linear relationship between the dependent variables (the row metrics) and the output variable (offensive or defensive rating).
+ct,CT,CT,Possessions / Chances,Possessions / Chances,pos,int,The total number of possessions (or chances).
+drbChncP100,CHNC,DRB CHNC/100,DRB Chances / 100 Poss,DRB Chances / 100 Poss,pos,num,
+drbChncP40,CHNC,DRB CHNC/40,DRB Chances / 40 Mins,DRB Chances / 40 Mins,pos,num,
+drbChncPg,CHNC,DRB CHNC/G,DRB Chances / Game,DRB Chances / Game,pos,num,
+efgPctAway,eFG%,eFG% AWAY,Effective FG%,Effective Field Goal Percentage,pos,pct,The player or team's field goal percentage taking into account the additional point from 3s.
+fgaFreq,FGA%,FGA%,FGA Frequency,Field Goal Attempt Frequency,pos,pct,Percentage of all field goal attempts that were taken in a single region.
+flp2,FLP2,FLP2,Far Left Paint 2,Far Left Paint 2,,,"Shooting stats on shots in the further-back, left corner of the paint (left side, from FT line forward for 7 feet)"
+frp2,FRP2,FRP2,Far Right Paint 2,Far Right Paint 2,,,"Shooting stats on shots in the further-back, right corner of the paint (right side, from FT line forward for 7 feet)"
+ftaRateAway,FTA Rate,FTA Rate AWAY,FT Attempt Rate,Free Throw Attempt Rate,pos,pct,"Team: A team's free throws attempted as a percentage of their field goal attempts.,  Player: A player's free throw attempts as a percentage of their field goal attempts."
+heave3,HEAVE3,HEAVE3,Heave,Heave,,,Shots taken from 30+ feet
+intercept,Intercept,Intercept,Intercept,Intercept,,,The intercept (often labeled the constant) is the expected mean value of the dependent variables when all independent variables = 0.
+lb2,LB2,LB2,Left Baseline 2s,Left Baseline 2s,,,Shooting stats on shots taken from the left baseline
+lc3,LC3,LC3,Left Corner 3s,Left Corner 3s,,,Shooting stats on corner 3s
+le2,LE2,LE2,Left Elbow 2s,Left Elbow 2s,,,Shooting stats on shots taken from the left elbow
+lng2,LNG2,LNG2,Long Range 2s,Long Range 2s,,,Shooting stats on 2P shots longer than 15 feet
+lng3,LNG3,LNG3,Long Range 3s,Long Range 3s,,,Shooting stats on 3P shots between 25 - 30 feet
+lw3,LW3,LW3,Left Wing 3s,Left Wing 3s,,,Shooting stats on left wing 3s
+med2,MED2,MED2,Medium Range 2s,Medium Range 2s,,,Shooting stats on shots between 10 - 15 feet
+mid2,MID2,MID2,Mid Range 2s,Mid Range 2s,,,Shooting stats on all 2P shots taken outside of the paint
+orbChncP100,CHNC,ORB CHNC/100,ORB Chances / 100 Poss,ORB Chances / 100 Poss,pos,num,
+orbChncP40,CHNC,ORB CHNC/40,ORB Chances / 40 Mins,ORB Chances / 40 Mins,pos,num,
+orbChncPg,CHNC,ORB CHNC/G,ORB Chances / Game,ORB Chances / Game,pos,num,
+orbPctAway,ORB%,ORB% AWAY,Off Rebound Pct,Offensive Rebound Percentage,pos,pct,"Team: Percentage of the team's missed shot that were offensive rebounded.,  Player: An estimate of the percentage of available offensive rebounds a player grabbed while he was on the floor."
+ortgAway,ORtg,ORtg AWAY,Offensive Rating,Offensive Rating,pos,num,
+paint2,PAINT2,PAINT2,In The Paint,In The Paint,,,Shooting stats on all shots taken in the paint but outside the restricted area
+pctAst,%AST,%AST,Pct of Assists,Pct of Assists,pos,pct,The percentage of total assists that were assists in this zone.
+ppc,PPC,PPC,Points Per Chance,Points Per Chance,pos,num2,The number of points scored per chance.
+ppp,PPP,PPP,Points Per Possession,Points Per Possession,pos,num2,The number of points scored per possession.
+pppc,PPPC,PPPC,Points Per Possession / Chance,Points Per Possession / Chance,pos,num2,The number of points scored per possession (or chance).
+pValue,Pr(>|t|),Pr(>|t|),,,pos,num3,"The p-value for each variable tests the null hypothesis that the variable has no predictive influence on the output (offensive / defensive rating). The smaller the p-value, the greater the evidence against the null hypothesis (the more likely the metric is predictive). P-values of 0.05 or 0.01 are commonly used to assess if a variable is statistically significant and predctive of the output."
+qualifierFreq,FREQ,FREQ,Frequency,Frequency,pos,pct,The percentage of possessions or chances that fall into this start type or length.
+rb2,RB2,RB2,Right Baseline 2s,Right Baseline 2s,,,Shooting stats on shots taken from the right baseline
+rc3,RC3,RC3,Right Corner 3s,Right Corner 3s,,,Shooting stats on right corner 3s
+re2,RE2,RE2,Right Elbow 2s,Right Elbow 2s,,,Shooting stats on shots taken from the right elbow
+rw3,RW3,RW3,Right Wing 3s,Right Wing 3s,,,Shooting stats on right wing 3s
+sht2,SHT2,SHT2,Short Range 2s,Short Range 2s,,,Shooting stats on shots between 4 - 10 feet
+sht3,SHT3,SHT3,Short Range 3s,Short Range 3s,,,Shooting stats on 3P shots under 25 feet
+slp2,SLP2,SLP2,Short Left Paint 2,Short Left Paint 2,,,"Shooting stats on shots in the closer, left corner of the paint (left side, close to hoop)"
+srp2,SRP2,SRP2,Short Right Paint 2,Short Right Paint 2,,,"Shooting stats on shots in the closer, right corner of the paint (right side, close to hoop)"
+stdError,Std. Error,Std. Error,,,pos,num3,The Standard Error is an estimation of the variance of the coefficient estimates.
+tok3,TOK3,TOK3,Top of Key 3s,Top of Key 3s,,,Shooting stats on top of key 3s
+tovPctAway,TOV%,TOV% AWAY,Turnover Pct,Turnover Percentage,neg,pct,"Team: Percentage of the team's possessions that ended in a turnover.,  Player: The percentage of possessions used by the player that ends in a turnover."
+tValue,T Stat,T Stat,,,pos,num2,"The t-statistic is the coefficient estimate divided by its standard error. The t-statistic is used in a t-test (compute the p-value) to determine whether to support or reject the null hypothesis (that the metric is not predictive of offensive / defensive rating). The greater the absolute value of the t-statistic, the greater the evidence against the null hypothesis."
+position,Pos,Pos,,,,txt,"One of G (guard) or F (forward, center). Positions favor guards (60% of all players), then forwards (30%), with few centers (5%) and missing positions (5%). Due to the very low presense of players labeled as Centers, we have combined centers with forwards."
+maPf2,Avail,MA 2PF,,,pos,num,The total number of possible first half minutes where starters could have played with 2 fouls.
+mpPf2,Played,MP 2PF,,,pos,num,The total number of first half minutes where starters played with 2 fouls.
+pf2Participation,2F PART%,2F PART%,2-Foul Participation Rate,2-Foul Participation Rate,pos,pct,The percentage of first half minutes with 2 fouls where the starter was playing.
+pfw2,3rd PF,3rd PF,3rd PFs in H1,3rd PFs Commited in 1st Half,neg,int,The total number of 3rd fouls committed by a player in the first half of games.
+pfw0P40,PF1/40,PF1/40,PF/40 | 0 PFs,PF/40 with 0 PFs,neg,num2,"The number of personal fouls committed per 40 minutes played by starters with zero fouls yet committed, in the first half of games."
+pfw1P40,PF2/40,PF2/40,PF/40 | 1 PF,PF/40 with 1 PF,neg,num2,"The number of personal fouls committed per 40 minutes played by starters with 1 foul already committed, in the first half of games."
+pfw01P40,PF12/40,PF12/40,PF/40 | 1-2 PFs,PF/40 with 1-2 PFs,neg,num2,"The number of personal fouls committed per 40 minutes played by starters with 0 or 1 fouls already committed, in the first half of games."
+pfw2P40,PF3/40,PF3/40,PF/40 | 2 PFs,PF/40 with 2 PFs,neg,num2,"The number of personal fouls committed per 40 minutes played by a starter with 2 fouls already committed, in the first half of games."
+pf2RateDrop,PF/40 Drop,PF/40 Drop,PF/40 Drop after 2PF,Decrease in PF/40 after 2nd PF,pos,num2,The decrease in a player or teams personal fouls / 40 minutes after picking up 2 fouls in the first half of games. Computed as their PF/40 with 0 or 1 fouls minus their PF/40 with 2 fouls. A large positive value indicates a larger (better) drop in PF/40 with 2 fouls.
+atr2FgPctSc2,,,,Rim FG% Allowed w/ Starting Center On w/ 2PF,pos,pct,aa
+atr2FgaFreqSc2,,,,Rim FGA% Allowed w/ Starting Center On w/ 2PF,pos,pct,aa
+atr2FgPctBc,,,,Rim FG% Allowed w/ Backup Center On,pos,pct,aa
+atr2FgaFreqBc,,,,Rim FGA% Allowed w/ Backup Center On,pos,pct,aa
+avgPossDiff,Poss Diff,Avg Poss Diff,,Average Possession Differential,pos,num2,"The average number of additional possessions by teams in 2 for 1 situations, from the start of the 2 for 1 through the remainder of the period."
+avgPtsDiff,Pts Diff,Avg Pts Diff,,Average Point Differential,pos,num2,"The average point differential by teams in 2 for 1 situations, from the start of the 2 for 1 through the remainder of the period."
+avgPPPDiff,PPP Diff,Avg PPP Diff,,Average PPP Differential,pos,num3,"The average difference in points per possession by teams in 2 for 1 situations, from the start of the 2 for 1 through the remainder of the period."
+tmPtsAvg,Pts,Tm Pts,,,pos,num2,"The average number of points scored by teams in 2 for 1 situations, from the start of the 2 for 1 through the remainder of the period."
+tmPossAvg,Poss,Tm Poss,,,pos,num2,"The average number of possessions by teams in 2 for 1 situations, from the start of the 2 for 1 through the remainder of the period."
+tmPPP,PPP,Tm PPP,,,pos,num3,"The average points / possession by teams in 2 for 1 situations, from the start of the 2 for 1 through the remainder of the period."
+oppPtsAvg,Pts,Opp Pts,,,pos,num2,"The average number of points allowed by teams in 2 for 1 situations, to the opposing team, from the start of the 2 for 1 through the remainder of the period."
+oppPossAvg,Poss,Opp Poss,,,pos,num2,"The average number of possessions allowed by teams in 2 for 1 situations, to the opposing team, from the start of the 2 for 1 through the remainder of the period."
+oppPPP,PPP,Opp PPP,,,pos,num3,"The average points / possession allowed by teams in 2 for 1 situations, to the opposing team, from the start of the 2 for 1 through the remainder of the period."
+fga1FgPct,FG1%,FG1%,,,pos,pct,
+rate2F1,2F1 Rate,2 For 1 Rate,,,pos,pct,The percentage of 2 for 1 opportunities (where a team starts a possession with 45 - 60 seconds remaining) where a team shoots or draws a foul leading to free throws with 40+ seconds remaining.
+secsToFga1Fta1,Speed,Speed,"Secs to FGA, FTs",Average Secs to FGA or FTs,neg,num2,"Given a 2 for 1 situation, the averarge number of seconds passed before a team shoots, or draws a foul leading to free throws."
+foulOut,GFO,GFO,,,neg,int,The total number of player-games where the player fouled out of the game.
+foulOutRate,GFO%,GFO%,,,neg,pct,The percentage of player-games where the player fouled out of the game.
+foulOutMinsPg,MPGFO,GFO MPG,,,pos,num,The number of minutes played per game by players in games where the player fouled out.
+h1Pf,H1 PF,H1 PF,,,neg,txt,The total number of personal fouls committed in the first half of the game.
+pf2Speed,2PF Speed,2PF Speed,,,pos,txt,The number of minutes into a game when a player picked up their 2nd personal foul.
+mpPf2Bucket,2FP Mins,2FP Mins,,,pos,txt,The number of minutes played by a player in the first half after committing a 2nd personal foul.
+fgaFreqZoneS01,FGA%,FGA% (0-10s) Z,FGA% (0-10s) % of Zone,FGA% (0-10s) % of Zone,pos,pct,Percentage of all shots taken in the shot zone that were taken with 0 - 10 seconds remaining on the shot clock.
+fgaFreqZoneS12,FGA%,FGA% (10-20s) Z,FGA% (10-20s) % of Zone,FGA% (10-20s) % of Zone,pos,pct,Percentage of all shots taken in the shot zone that were taken with 10 - 20 seconds remaining on the shot clock.
+fgaFreqZoneS23,FGA%,FGA% (20-30s) Z,FGA% (20-30s) % of Zone,FGA% (20-30s) % of Zone,pos,pct,Percentage of all shots taken in the shot zone that were taken with 20 - 30 seconds remaining on the shot clock.
+fgaFreqClockS01,FGA%,FGA% (0-10s) C,FGA% (0-10s) % of Clock,FGA% (0-10s) % of 0-10s shots,pos,pct,Percentage of all shots taken with 0 - 10 seconds remaining on the shot clock that were taken in the shot zone.
+fgaFreqClockS12,FGA%,FGA% (10-20s) C,FGA% (10-20s) % of Clock,FGA% (10-20s) % of 10-20s shots,pos,pct,Percentage of all shots taken with 10 - 20 seconds remaining on the shot clock that were taken in the shot zone.
+fgaFreqClockS23,FGA%,FGA% (20-30s) C,FGA% (20-30s) % of Clock,FGA% (20-30s) % of 20-30s shots,pos,pct,Percentage of all shots taken with 20 - 30 seconds remaining on the shot clock that were taken in the shot zone.
